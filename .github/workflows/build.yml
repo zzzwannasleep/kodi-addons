@@ -79,16 +79,32 @@ jobs:
             git -C "$RUNNER_TEMP/pages" push origin gh-pages
           fi
 
-      - name: release every new addon version
+      - name: publish consolidated latest release
         run: |
-          # The zip is named <id>-<version>.zip, which is also the tag, so a
-          # version that is already released simply finds its tag and is skipped.
-          for zip in "$RUNNER_TEMP"/repo/*/*.zip; do
-            tag=$(basename "$zip" .zip)
-            if gh release view "$tag" >/dev/null 2>&1; then
-              echo "$tag already released"
-              continue
-            fi
-            gh release create "$tag" "$zip" --title "$tag" \
-              --notes "先装一次 repository.kodiaddons zip，之后 Kodi 会自动提示更新；也可以直接装这个 zip，但手动装的插件不会自动更新。"
+          tag="latest"
+          assets=()
+          for id in plugin.video.uhdnow plugin.video.embykodi repository.kodiaddons; do
+            for z in "$RUNNER_TEMP"/repo/"$id"/*.zip; do
+              [ -f "$z" ] && assets+=("$z")
+            done
           done
+
+          notes=$(cat <<'EOF'
+          ### 最新版本合集
+
+          - **UHDNow 原生插件** (`plugin.video.uhdnow`): 原生 UHDNow API、本地 HTTP/1.1 断点续传代理、原生弹幕、统一详情页、无极滚动与 SmartView 视图同步
+          - **Emby-Ver.Kodi（feat.Lin）** (`plugin.video.embykodi`): 官方 Emby OpenAPI SDK、HTTP Keep-Alive 连接池、并行详情页加载、统一详情页、无极滚动与 SmartView 视图同步
+          - **Kodi 仓库源** (`repository.kodiaddons`): 推荐先安装一次仓库源 zip，后续 Kodi 会通过 GitHub Pages 自动提示更新；也可以直接安装上方对应插件 zip。
+          EOF
+          )
+
+          # Delete existing latest release (if any) so only current assets remain, then recreate
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release delete "$tag" --yes --cleanup-tag || true
+          fi
+          git tag -f "$tag" "$GITHUB_SHA"
+          git push -f origin "refs/tags/$tag"
+          gh release create "$tag" "${assets[@]}" \
+            --title "Latest Addons (UHDNow + Emby-Ver.Kodi)" \
+            --notes "$notes" \
+            --latest
