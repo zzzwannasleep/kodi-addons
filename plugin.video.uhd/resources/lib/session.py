@@ -8,6 +8,7 @@ source tree.
 """
 import json
 import os
+import tempfile
 import uuid
 
 import xbmc
@@ -42,19 +43,54 @@ def _device_id():
     return did
 
 
-def _read_cache():
+def _normalize_server(raw):
+    server = (raw or "").strip().rstrip("/")
+    if server and "://" not in server:
+        server = "https://" + server
+    return server
+
+
+def _read_json(path):
     try:
-        with open(TOKEN_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, dict) else {}
     except Exception:
         return {}
 
 
+def _write_json(path, data):
+    parent = os.path.dirname(path) or PROFILE
+    if not os.path.isdir(parent):
+        os.makedirs(parent, exist_ok=True)
+    tmp_path = None
+    try:
+        with tempfile.NamedTemporaryFile(
+            mode="w",
+            encoding="utf-8",
+            dir=parent,
+            prefix=".tmp-",
+            suffix=".json",
+            delete=False,
+        ) as f:
+            tmp_path = f.name
+            json.dump(data, f)
+        os.replace(tmp_path, path)
+        tmp_path = None
+    finally:
+        if tmp_path:
+            try:
+                os.remove(tmp_path)
+            except OSError:
+                pass
+
+
+def _read_cache():
+    return _read_json(TOKEN_FILE)
+
+
 def _write_cache(data):
-    if not os.path.isdir(PROFILE):
-        os.makedirs(PROFILE, exist_ok=True)
-    with open(TOKEN_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f)
+    _write_json(TOKEN_FILE, data)
 
 
 def clear_cache():
@@ -75,7 +111,7 @@ def get_client(interactive=True, force_login=False):
     interactive=False suppresses the settings dialog / notifications, for use
     from the background service.
     """
-    server = ADDON.getSetting("server").strip()
+    server = _normalize_server(ADDON.getSetting("server"))
     username = ADDON.getSetting("username").strip()
     password = ADDON.getSetting("password")
     if not server or not username:
@@ -83,11 +119,10 @@ def get_client(interactive=True, force_login=False):
             notify(ADDON.getLocalizedString(30901))
             ADDON.openSettings()
         return None
-    if "://" not in server:
-        server = "https://" + server
 
     cache = {} if force_login else _read_cache()
-    fresh = cache.get("server") == server
+    fresh = (cache.get("server") == server
+             and cache.get("username") == username)
     client = UHD(server, _device_id(),
                  token=cache.get("token") if fresh else None,
                  user_id=cache.get("user_id") if fresh else None,
@@ -109,7 +144,12 @@ def get_client(interactive=True, force_login=False):
         if interactive:
             notify(str(e))
         return None
-    _write_cache({"server": server, "token": token, "user_id": user_id})
+    _write_cache({
+        "server": server,
+        "username": username,
+        "token": token,
+        "user_id": user_id,
+    })
     return client
 
 
@@ -124,13 +164,9 @@ def capability(name, probe):
     do anything, and the only honest way to tell them apart is to ask. Probing
     costs two requests, so the answer is kept per server and per capability.
     """
-    server = ADDON.getSetting("server").strip()
+    server = _normalize_server(ADDON.getSetting("server"))
     key = "%s|%s" % (server, name)
-    try:
-        with open(CAPS_FILE, "r", encoding="utf-8") as f:
-            cache = json.load(f)
-    except Exception:
-        cache = {}
+    cache = _read_json(CAPS_FILE)
     if key in cache:
         return cache[key]
     try:
@@ -139,21 +175,14 @@ def capability(name, probe):
         log("capability probe %r failed: %s" % (name, e))
         return False
     cache[key] = value
-    if not os.path.isdir(PROFILE):
-        os.makedirs(PROFILE, exist_ok=True)
-    with open(CAPS_FILE, "w", encoding="utf-8") as f:
-        json.dump(cache, f)
+    _write_json(CAPS_FILE, cache)
     log("capability %r on this server: %s" % (name, value))
     return value
 
 
 # ------------------------------------------------------------------ sort prefs
 def _read_sorts():
-    try:
-        with open(SORT_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except Exception:
-        return {}
+    return _read_json(SORT_FILE)
 
 
 def get_sort(key):
@@ -167,7 +196,4 @@ def get_sort(key):
 def set_sort(key, by, order):
     data = _read_sorts()
     data[key] = {"by": by, "order": order}
-    if not os.path.isdir(PROFILE):
-        os.makedirs(PROFILE, exist_ok=True)
-    with open(SORT_FILE, "w", encoding="utf-8") as f:
-        json.dump(data, f)
+    _write_json(SORT_FILE, data)

@@ -4,6 +4,7 @@ import re
 import urllib.parse
 
 import xbmc
+import xbmcaddon
 import xbmcgui
 import xbmcplugin
 
@@ -108,7 +109,10 @@ def make_listitem(api, item, playable, standalone=False):
     if item.get("Genres"):
         tag.setGenres(list(item["Genres"]))
     if item.get("Studios"):
-        tag.setStudios([s.get("Name", "") for s in item["Studios"]])
+        studios = [s.get("Name") for s in item["Studios"]
+                   if isinstance(s, dict) and s.get("Name")]
+        if studios:
+            tag.setStudios(studios)
     if item.get("OfficialRating"):
         tag.setMpaa(item["OfficialRating"])
     if item.get("CommunityRating"):
@@ -131,29 +135,39 @@ def make_listitem(api, item, playable, standalone=False):
         tag.setTvShowTitle(item["SeriesName"])
 
     people = item.get("People") or []
+    actors = [p for p in people if p.get("Type") == "Actor"]
     cast = [xbmc.Actor(p.get("Name", ""), p.get("Role", "") or "", i,
                        api.image_url(p["Id"], "Primary", p.get("PrimaryImageTag"))
                        if p.get("PrimaryImageTag") and p.get("Id") else "")
-            for i, p in enumerate(people) if p.get("Type") == "Actor"]
+            for i, p in enumerate(actors)]
     if cast:
         tag.setCast(cast)
-    directors = [p.get("Name", "") for p in people if p.get("Type") == "Director"]
+    directors = [p.get("Name") for p in people
+                 if p.get("Type") == "Director" and p.get("Name")]
     if directors:
         tag.setDirectors(directors)
-    writers = [p.get("Name", "") for p in people if p.get("Type") == "Writer"]
+    writers = [p.get("Name") for p in people
+               if p.get("Type") == "Writer" and p.get("Name")]
     if writers:
         tag.setWriters(writers)
 
     ids = item.get("ProviderIds") or {}
     if ids:
-        try:
-            tag.setUniqueIDs({k.lower(): str(v) for k, v in ids.items()},
-                             "imdb" if "Imdb" in ids else "tmdb")
-        except (AttributeError, TypeError):
-            pass  # older Kodi: unique ids are cosmetic here, skip silently
+        lower_ids = {k.lower(): str(v) for k, v in ids.items() if v}
+        if lower_ids:
+            default_id = ("imdb" if "imdb" in lower_ids else
+                          ("tmdb" if "tmdb" in lower_ids else
+                           next(iter(lower_ids))))
+            try:
+                tag.setUniqueIDs(lower_ids, default_id)
+            except (AttributeError, TypeError):
+                pass  # older Kodi: unique ids are cosmetic here, skip silently
 
     user = item.get("UserData") or {}
-    tag.setPlaycount(int(user.get("PlayCount") or 0))
+    playcount = int(user.get("PlayCount") or 0)
+    if user.get("Played") and playcount == 0:
+        playcount = 1
+    tag.setPlaycount(playcount)
     if playable:
         li.setProperty("IsPlayable", "true")
         resume = _seconds(user.get("PlaybackPositionTicks"))
@@ -180,12 +194,19 @@ def context_menu(base, item):
 
 _STRINGS = {30310: "Remove from favourites", 30311: "Add to favourites",
             30312: "Mark as unwatched", 30313: "Mark as watched"}
+_ADDON = None
+_CTX_CACHE = {}
 
 
 def _ctx_label(sid):
-    import xbmcaddon
-    text = xbmcaddon.Addon().getLocalizedString(sid)
-    return text or _STRINGS[sid]
+    global _ADDON
+    label = _CTX_CACHE.get(sid)
+    if label is None:
+        if _ADDON is None:
+            _ADDON = xbmcaddon.Addon()
+        label = _ADDON.getLocalizedString(sid) or _STRINGS[sid]
+        _CTX_CACHE[sid] = label
+    return label
 
 
 def add_sort_methods(handle):

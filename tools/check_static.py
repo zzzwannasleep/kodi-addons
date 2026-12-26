@@ -67,8 +67,10 @@ def _compile():
         for f in files:
             if f.endswith(".py"):
                 path = os.path.join(base, f)
+                with open(path, encoding="utf-8") as fh:
+                    source = fh.read()
                 try:
-                    compile(open(path, encoding="utf-8").read(), path, "exec")
+                    compile(source, path, "exec")
                 except SyntaxError as e:
                     raise AssertionError("%s: %s" % (rel(path), e))
                 n += 1
@@ -132,7 +134,9 @@ def _po_ids(addon, lang):
                         "resource.language.%s" % lang, "strings.po")
     if not os.path.exists(path):
         return None
-    return set(re.findall(r'msgctxt "#(\d+)"', open(path, encoding="utf-8").read()))
+    with open(path, encoding="utf-8") as fh:
+        text = fh.read()
+    return set(re.findall(r'msgctxt "#(\d+)"', text))
 
 
 @check("string ids resolve")
@@ -154,16 +158,31 @@ def _strings():
             dirs[:] = [d for d in dirs if d != "__pycache__"]
             for f in files:
                 if f.endswith(".py"):
-                    src += open(os.path.join(base, f), encoding="utf-8").read()
+                    with open(os.path.join(base, f), encoding="utf-8") as fh:
+                        src += fh.read()
         wanted |= set(re.findall(r"\bL\((\d{5})", src))
         wanted |= set(re.findall(r"getLocalizedString\((\d{5})\)", src))
+        for call in re.findall(r"\b_ctx_label\([^)]*\)", src):
+            wanted |= set(re.findall(r"\b(3\d{4})\b", call))
+        wanted |= set(re.findall(r'\(\s*["\'][^"\']+["\']\s*,\s*(3\d{4})\s*\)', src))
+        wanted |= set(re.findall(r'\b(3\d{4})\s*:\s*["\']', src))
         if not wanted:
             return ""
+        po_by_lang = {}
         for lang in LANGS:
             ids = _po_ids(addon, lang)
             assert ids is not None, "no %s strings.po" % lang
             missing = sorted(wanted - ids)
             assert not missing, "%s misses %s" % (lang, missing)
+            po_by_lang[lang] = ids
+        base_lang = LANGS[0]
+        base_ids = po_by_lang[base_lang]
+        for lang in LANGS[1:]:
+            only_base = sorted(base_ids - po_by_lang[lang])
+            only_other = sorted(po_by_lang[lang] - base_ids)
+            assert not only_base and not only_other, (
+                "%s/%s strings.po mismatch (missing in %s: %s, extra in %s: %s)"
+                % (base_lang, lang, lang, only_base, lang, only_other))
         return "%d ids" % len(wanted)
     return each_addon(one)
 
@@ -178,7 +197,8 @@ def _settings_used():
             dirs[:] = [d for d in dirs if d != "__pycache__"]
             for f in files:
                 if f.endswith(".py"):
-                    text = open(os.path.join(base, f), encoding="utf-8").read()
+                    with open(os.path.join(base, f), encoding="utf-8") as fh:
+                        text = fh.read()
                     used |= set(re.findall(
                         r'[gs]etSetting(?:Int|Bool)?\(["\']([a-z_]+)["\']', text))
         missing = used - declared
@@ -193,7 +213,8 @@ def _tiles():
         main = os.path.join(addon, "main.py")
         if not os.path.exists(main):
             return ""
-        names = re.findall(r'tile_art\("(\w+)"\)', open(main, encoding="utf-8").read())
+        with open(main, encoding="utf-8") as fh:
+            names = re.findall(r'tile_art\("(\w+)"\)', fh.read())
         media = os.path.join(addon, "resources", "media")
         for name in names:
             # Estuary's grid views print no per-item label, so a missing tile
@@ -213,7 +234,8 @@ def _no_credentials():
             if not f.endswith((".py", ".xml", ".po", ".md", ".txt", ".yml", ".yaml")):
                 continue
             path = os.path.join(base, f)
-            text = open(path, encoding="utf-8", errors="replace").read()
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                text = fh.read()
             for m in re.finditer(r'https?://[\w.-]*uhd[\w.-]*|"Pw"\s*:\s*"[^"]+"'
                                  r'|api_key=[A-Za-z0-9]{16,}', text):
                 hit = m.group(0)
@@ -260,8 +282,10 @@ def _zip():
             "%s: compiled artefacts in the zip" % addon
     # Kodi rejects the index if the checksum does not match the bytes on disk,
     # which is what a CRLF-translating text write silently causes.
-    want = open(os.path.join(out, "addons.xml.md5"), encoding="utf-8").read().strip()
-    got = hashlib.md5(open(os.path.join(out, "addons.xml"), "rb").read()).hexdigest()
+    with open(os.path.join(out, "addons.xml.md5"), encoding="utf-8") as fh:
+        want = fh.read().strip()
+    with open(os.path.join(out, "addons.xml"), "rb") as fh:
+        got = hashlib.md5(fh.read()).hexdigest()
     assert got == want, "addons.xml.md5 does not match addons.xml"
     return "%d zips" % len(zips)
 
@@ -272,7 +296,8 @@ KODI_LINK = re.compile(r'<a href="([^"]*)"[^>]*>\s*(.*?)\s*</a>')
 
 
 def kodi_entries(path):
-    html = open(path, encoding="utf-8").read()
+    with open(path, encoding="utf-8") as fh:
+        html = fh.read()
     return {href for href, text in KODI_LINK.findall(html)
             if urllib.parse.unquote(href) == text}
 

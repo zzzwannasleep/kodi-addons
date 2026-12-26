@@ -24,6 +24,7 @@ Shared behaviour worth knowing:
     resume work at all.
   * Playback is direct play; no transcoding path exists on either server.
 """
+import gzip
 import json
 import ssl
 import time
@@ -34,7 +35,7 @@ import uuid
 
 TICKS_PER_SEC = 10000000
 CLIENT = "Kodi"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 # Retried rather than surfaced: the gateway produces these on its own.
 TRANSIENT = (502, 503, 504)
 RETRIES = 3
@@ -87,6 +88,7 @@ class UHD(object):
                 url += "?" + urllib.parse.urlencode(clean)
         data = None
         headers = {"Accept": "application/json",
+                   "Accept-Encoding": "gzip",
                    "User-Agent": USER_AGENT,
                    "X-Emby-Authorization": self._auth_header()}
         if self.token:
@@ -105,16 +107,24 @@ class UHD(object):
                 with urllib.request.urlopen(req, timeout=self.timeout,
                                             context=self._ctx) as r:
                     raw = r.read()
+                    resp_headers = getattr(r, "headers", None)
+                    if (raw and resp_headers and
+                            "gzip" in (resp_headers.get("Content-Encoding") or "").lower()):
+                        raw = gzip.decompress(raw)
                 break
             except urllib.error.HTTPError as e:
                 if e.code == 401:
                     raise AuthError("401 unauthorized on " + path)
                 if e.code in TRANSIENT and attempt < RETRIES - 1:
+                    self._log("retrying %s %s (%d/%d): HTTP %s" % (
+                        method, path, attempt + 1, RETRIES - 1, e.code))
                     time.sleep(RETRY_WAIT)
                     continue
                 raise ApiError("HTTP %s on %s" % (e.code, path))
             except Exception as e:
                 if attempt < RETRIES - 1:
+                    self._log("retrying %s %s (%d/%d): %s" % (
+                        method, path, attempt + 1, RETRIES - 1, e))
                     time.sleep(RETRY_WAIT)
                     continue
                 raise ApiError("%s on %s" % (e, path))
@@ -130,11 +140,12 @@ class UHD(object):
 
     # ------------------------------------------------------------------- auth
     @staticmethod
-    def public_info(server, timeout=15):
+    def public_info(server, timeout=15, verify_ssl=True):
         req = urllib.request.Request(server.rstrip("/") + "/emby/System/Info/Public",
                                      headers={"Accept": "application/json",
                                               "User-Agent": USER_AGENT})
-        with urllib.request.urlopen(req, timeout=timeout) as r:
+        ctx = None if verify_ssl else ssl._create_unverified_context()
+        with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
             return json.loads(r.read().decode("utf-8"))
 
     def authenticate(self, username, password):
@@ -142,8 +153,11 @@ class UHD(object):
                           body={"Username": username, "Pw": password})
         if not d or not d.get("AccessToken"):
             raise AuthError("server returned no access token")
+        user_id = (d.get("User") or {}).get("Id")
+        if not user_id:
+            raise AuthError("server returned no user id")
         self.token = d["AccessToken"]
-        self.user_id = d["User"]["Id"]
+        self.user_id = user_id
         return self.token, self.user_id
 
     # ---------------------------------------------------------------- browsing
@@ -290,14 +304,15 @@ class UHD(object):
                     if url.startswith("/"):
                         url = self.server + url
                     return url, session, ms
-        except (ApiError, AuthError) as e:
+        except ApiError as e:
             self._log("PlaybackInfo failed, using /Videos/stream: %s" % e)
         # Fallback: this endpoint 302s to the CDN and is what the web player
         # falls back to as well.
+        params = {"MediaSourceId": media_source_id or item_id, "Static": "true"}
+        if self.token:
+            params["api_key"] = self.token
         return ("%s/emby/Videos/%s/stream?%s" % (
-            self.server, item_id,
-            urllib.parse.urlencode({"MediaSourceId": media_source_id or item_id,
-                                    "Static": "true", "api_key": self.token})),
+            self.server, item_id, urllib.parse.urlencode(params)),
             session, None)
 
     def subtitle_urls(self, item_id, source):
@@ -323,12 +338,22 @@ class UHD(object):
             url = s.get("DeliveryUrl")
             if url:
                 url = self.server + url if url.startswith("/") else url
-                sep = "&" if "?" in url else "?"
-                urls.append(url + sep + "api_key=" + (self.token or ""))
+                if self.token:
+                    qkeys = [k for k, _ in urllib.parse.parse_qsl(
+                        urllib.parse.urlsplit(url).query, keep_blank_values=True)]
+                    if "api_key" not in qkeys:
+                        sep = "&" if "?" in url else "?"
+                        url = url + sep + urllib.parse.urlencode({"api_key": self.token})
+                urls.append(url)
             else:
-                urls.append("%s/emby/Videos/%s/%s/Subtitles/%s/Stream.srt?%s" % (
-                    self.server, item_id, msid, s.get("Index"),
-                    urllib.parse.urlencode({"api_key": self.token})))
+                idx = s.get("Index")
+                if idx is None:
+                    continue
+                sub_url = "%s/emby/Videos/%s/%s/Subtitles/%s/Stream.srt" % (
+                    self.server, item_id, msid, idx)
+                if self.token:
+                    sub_url += "?" + urllib.parse.urlencode({"api_key": self.token})
+                urls.append(sub_url)
         return urls
 
     def _report(self, path, item_id, media_source_id, ticks, session, extra=None):
@@ -361,10 +386,14 @@ class UHD(object):
 
     # ------------------------------------------------------------------ images
     def image_url(self, item_id, kind="Primary", tag=None, max_width=None):
-        q = {"api_key": self.token}
+        q = {}
+        if self.token:
+            q["api_key"] = self.token
         if tag:
             q["tag"] = tag
         if max_width:
             q["maxWidth"] = max_width
-        return "%s/emby/Items/%s/Images/%s?%s" % (
-            self.server, item_id, kind, urllib.parse.urlencode(q))
+        url = "%s/emby/Items/%s/Images/%s" % (self.server, item_id, kind)
+        if q:
+            url += "?" + urllib.parse.urlencode(q)
+        return url

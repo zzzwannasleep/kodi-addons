@@ -20,6 +20,7 @@ Run: python tools/make_repo.py [--out repo] [--base-url https://...]
 """
 import argparse
 import hashlib
+import html
 import os
 import shutil
 import sys
@@ -66,8 +67,10 @@ def zip_addon(addon_dir, out_dir, addon_name=None, version=None):
                 if name.endswith(SKIP_SUFFIX):
                     continue
                 full = os.path.join(base, name)
-                z.write(full, os.path.join(addon_name,
-                                           os.path.relpath(full, addon_dir)))
+                arcname = os.path.join(
+                    addon_name, os.path.relpath(full, addon_dir)
+                ).replace(os.sep, "/")
+                z.write(full, arcname)
     # Kodi shows these while browsing the repository, before anything is installed.
     for extra in ("addon.xml", "icon.png", "fanart.jpg"):
         src = os.path.join(addon_dir, extra)
@@ -145,11 +148,12 @@ def write_landing(out_dir, base, addons):
     rows = "\n".join(
         '<tr><td>{name}</td><td>{ver}</td>'
         '<td><a href="{id}/{id}-{ver}.zip">{id}-{ver}.zip</a></td></tr>'.format(
-            id=a["id"], ver=a["version"], name=a["name"]) for a in addons)
+            id=a["id"], ver=a["version"], name=html.escape(a["name"] or ""))
+        for a in addons)
     # Self-titled links so this page doubles as a browsable directory in Kodi.
     dirs = "\n".join('<a href="%s/">%s/</a>' % (i, i)
                      for i in [a["id"] for a in addons] + [REPO_ID])
-    html = """<!doctype html>
+    page = """<!doctype html>
 <html lang="zh-CN"><meta charset="utf-8">
 <title>Kodi 插件库</title>
 <style>body{{font:16px/1.7 system-ui,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1rem}}
@@ -172,9 +176,10 @@ nav a{{margin-right:1rem;color:#888;font-size:.85em}}</style>
 <p>手动装的插件不会自动更新，升级要自己重装。插件里的地址与账号在各自的设置中填写，本仓库不含任何地址或凭据。</p>
 <nav>{dirs}</nav>
 </html>
-""".format(base=base, rows=rows, dirs=dirs, repoid=REPO_ID, repover=REPO_VERSION)
+""".format(base=html.escape(base), rows=rows, dirs=dirs,
+           repoid=REPO_ID, repover=REPO_VERSION)
     with open(os.path.join(out_dir, "index.html"), "w", encoding="utf-8") as f:
-        f.write(html)
+        f.write(page)
 
 
 def main():

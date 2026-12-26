@@ -10,9 +10,9 @@ import xbmcgui
 import xbmcplugin
 import xbmcvfs
 
-from resources.lib.api import ApiError, AuthError, TICKS_PER_SEC
+from resources.lib.api import ApiError, AuthError
 from resources.lib.listing import (add_sort_methods, build_url, context_menu,
-                                   make_listitem, MEDIA_TYPES)
+                                   make_listitem)
 from resources.lib import session
 
 ADDON = xbmcaddon.Addon()
@@ -40,11 +40,40 @@ def default_sort():
     return field, order
 
 
-def add_dir(label, art=None, **params):
+def _int_arg(name, default=0):
+    try:
+        return max(0, int(ARGS.get(name)))
+    except (ValueError, TypeError):
+        return default
+
+
+def _fail_request(action):
+    if action == "play":
+        xbmcplugin.setResolvedUrl(HANDLE, False, xbmcgui.ListItem())
+    elif HANDLE >= 0:
+        xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+
+
+def _require_arg(name):
+    val = ARGS.get(name)
+    if not val:
+        session.log("missing required argument %r for action %r"
+                    % (name, ARGS.get("action")), xbmc.LOGERROR)
+        _fail_request(ARGS.get("action"))
+        return None
+    return val
+
+
+def _dir_entry(label, art=None, **params):
     li = xbmcgui.ListItem(label=label)
     li.setArt(art or {"icon": "DefaultFolder.png"})
     li.setIsFolder(True)
-    xbmcplugin.addDirectoryItem(HANDLE, build_url(BASE, **params), li, True)
+    return build_url(BASE, **params), li, True
+
+
+def add_dir(label, art=None, **params):
+    url, li, is_folder = _dir_entry(label, art, **params)
+    xbmcplugin.addDirectoryItem(HANDLE, url, li, is_folder)
 
 
 def finish(content=None, sort=True):
@@ -73,8 +102,10 @@ def render(api, items, content, playable_override=None, total=None,
         playable = (kind in PLAYABLE_TYPES) if playable_override is None else playable_override
         li = make_listitem(api, item, playable, standalone)
         if playable:
-            msid = (item.get("MediaSources") or [{}])[0].get("Id")
-            url = build_url(BASE, action="play", id=item["Id"], msid=msid)
+            # Do not pre-fill msid from list queries: servers may include one
+            # or many MediaSources in list payloads, and passing an msid here
+            # would short-circuit choose_source() and bypass the version picker.
+            url = build_url(BASE, action="play", id=item["Id"])
         elif kind == "Series":
             url = build_url(BASE, action="seasons", id=item["Id"])
         elif kind == "Season":
@@ -111,11 +142,13 @@ def tile_art(name):
 
 
 def route_root(api):
-    add_dir(L(30301, "Resume"), tile_art("resume"), action="resume")
-    add_dir(L(30302, "Next up"), tile_art("nextup"), action="nextup")
-    add_dir(L(30303, "Recently added"), tile_art("latest"), action="latest")
-    add_dir(L(30304, "Favourites"), tile_art("favorites"), action="favorites")
-    add_dir(L(30305, "Search"), tile_art("search"), action="search")
+    entries = [
+        _dir_entry(L(30301, "Resume"), tile_art("resume"), action="resume"),
+        _dir_entry(L(30302, "Next up"), tile_art("nextup"), action="nextup"),
+        _dir_entry(L(30303, "Recently added"), tile_art("latest"), action="latest"),
+        _dir_entry(L(30304, "Favourites"), tile_art("favorites"), action="favorites"),
+        _dir_entry(L(30305, "Search"), tile_art("search"), action="search"),
+    ]
     for view in api.views():
         art = {}
         tags = view.get("ImageTags") or {}
@@ -126,8 +159,10 @@ def route_root(api):
             art = {"poster": url, "thumb": url, "icon": url}
         collection = view.get("CollectionType")
         types = {"movies": "Movie", "tvshows": "Series"}.get(collection)
-        add_dir(view.get("Name", ""), art or None, action="items",
-                parent=view["Id"], types=types, content=collection)
+        entries.append(_dir_entry(view.get("Name", ""), art or None,
+                                  action="items", parent=view["Id"],
+                                  types=types, content=collection))
+    xbmcplugin.addDirectoryItems(HANDLE, entries, len(entries))
     # "videos" is what unlocks the big grid views for the home screen: with no
     # content type Estuary only offers the icon wall, whose image slot is a
     # 160x130 box meant for studio logos -- artwork renders postage-stamp size
@@ -175,7 +210,7 @@ def resolve_sort(parent):
 def route_items(api):
     parent = ARGS.get("parent")
     types = ARGS.get("types") or None
-    start = int(ARGS.get("start") or 0)
+    start = _int_arg("start")
     sort_by, sort_order = resolve_sort(parent)
     data = api.items(parent_id=parent, types=types, start=start,
                      limit=page_size(), sort_by=sort_by, sort_order=sort_order)
@@ -236,18 +271,22 @@ def route_sortmenu(api):
 def route_genres(api):
     types, content = ARGS.get("types") or None, ARGS.get("content")
     names = [g.get("Name") for g in api.genres() if g.get("Name")]
-    for name in names:
-        add_dir(name, None, action="genre", genre=name, types=types,
-                content=content)
-    if not names:
+    if names:
+        entries = [_dir_entry(name, None, action="genre", genre=name,
+                              types=types, content=content)
+                   for name in names]
+        xbmcplugin.addDirectoryItems(HANDLE, entries, len(entries))
+    else:
         session.notify(L(30341, "This server returned no genres"))
     finish(sort=False)
 
 
 def route_genre(api):
-    genre = ARGS["genre"]
+    genre = _require_arg("genre")
+    if not genre:
+        return
     types, content = ARGS.get("types") or None, ARGS.get("content")
-    start = int(ARGS.get("start") or 0)
+    start = _int_arg("start")
     sort_by, sort_order = default_sort()
     data = api.by_genre(genre, types=types, start=start, limit=page_size(),
                         sort_by=sort_by, sort_order=sort_order)
@@ -259,7 +298,9 @@ def route_genre(api):
 
 
 def route_seasons(api):
-    series_id = ARGS["id"]
+    series_id = _require_arg("id")
+    if not series_id:
+        return
     seasons = api.seasons(series_id)
     if len(seasons) == 1:
         # Single-season shows: skip the pointless intermediate level.
@@ -268,7 +309,10 @@ def route_seasons(api):
 
 
 def route_episodes(api):
-    render(api, api.episodes(ARGS["id"], ARGS.get("season")), "episodes")
+    series_id = _require_arg("id")
+    if not series_id:
+        return
+    render(api, api.episodes(series_id, ARGS.get("season")), "episodes")
 
 
 def route_resume(api):
@@ -285,7 +329,7 @@ def route_latest(api):
 
 
 def route_favorites(api):
-    start = int(ARGS.get("start") or 0)
+    start = _int_arg("start")
     data = api.favorites(start=start, limit=page_size())
     render(api, data.get("Items", []), "movies", standalone=True,
            total=data.get("TotalRecordCount"), start=start,
@@ -298,7 +342,7 @@ def route_search(api):
         term = xbmcgui.Dialog().input(L(30305, "Search"), type=xbmcgui.INPUT_ALPHANUM)
         if not term:
             return finish(sort=False)
-    start = int(ARGS.get("start") or 0)
+    start = _int_arg("start")
     data = api.items(types="Movie,Series", search=term, start=start,
                      limit=page_size(), sort_by="SortName")
     render(api, data.get("Items", []), "movies", standalone=True,
@@ -357,7 +401,9 @@ def choose_source(api, item_id, msid):
 
 
 def route_play(api):
-    item_id = ARGS["id"]
+    item_id = _require_arg("id")
+    if not item_id:
+        return
     picked = choose_source(api, item_id, ARGS.get("msid") or None)
     if picked is None:
         # The version dialog was dismissed. Fail the resolve so Kodi stays on
@@ -381,12 +427,18 @@ def route_play(api):
 
 
 def route_favorite(api):
-    api.set_favorite(ARGS["id"], ARGS.get("on") == "1")
+    item_id = _require_arg("id")
+    if not item_id:
+        return
+    api.set_favorite(item_id, ARGS.get("on") == "1")
     xbmc.executebuiltin("Container.Refresh")
 
 
 def route_played(api):
-    api.set_played(ARGS["id"], ARGS.get("on") == "1")
+    item_id = _require_arg("id")
+    if not item_id:
+        return
+    api.set_played(item_id, ARGS.get("on") == "1")
     xbmc.executebuiltin("Container.Refresh")
 
 
@@ -407,8 +459,7 @@ def main():
         return xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
     api = session.get_client()
     if api is None:
-        if HANDLE >= 0:
-            xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+        _fail_request(action)
         return
     try:
         try:
@@ -420,20 +471,17 @@ def main():
             session.clear_cache()
             api = session.get_client(force_login=True)
             if api is None:
-                if HANDLE >= 0:
-                    xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+                _fail_request(action)
                 return
             handler(api)
     except AuthError:
         session.clear_cache()
         session.notify(L(30902, "Login failed"))
-        if HANDLE >= 0:
-            xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+        _fail_request(action)
     except ApiError as e:
         session.log("api error: %s" % e, xbmc.LOGERROR)
         session.notify(str(e))
-        if HANDLE >= 0:
-            xbmcplugin.endOfDirectory(HANDLE, succeeded=False)
+        _fail_request(action)
 
 
 if __name__ == "__main__":
