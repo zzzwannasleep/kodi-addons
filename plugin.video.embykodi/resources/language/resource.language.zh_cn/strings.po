@@ -1,0 +1,611 @@
+# Kodi Media Center language file
+# Addon Name: Emby-Ver.Kodi（feat.Lin）
+# Addon id: plugin.video.embykodi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_CN\n"
+
+msgctxt "#30001"
+msgid "Emby-Ver.Kodi (feat.Lin)"
+msgstr "Emby-Ver.Kodi（feat.Lin）"
+
+# 服务器与账号设置 (30100-30125)
+msgctxt "#30100"
+msgid "Server & Account"
+msgstr "服务器与账号"
+
+msgctxt "#30101"
+msgid "Configure Emby server connections and credentials"
+msgstr "配置 Emby 服务器连接与账号凭据"
+
+msgctxt "#30102"
+msgid "Connection"
+msgstr "服务器连接"
+
+msgctxt "#30103"
+msgid "Quick Actions & Multi-Server"
+msgstr "快捷操作与多服务器"
+
+msgctxt "#30110"
+msgid "Server URL"
+msgstr "服务器地址"
+
+msgctxt "#30111"
+msgid "Full URL of your Emby server (e.g. https://emby.example.com:8920)"
+msgstr "Emby 服务器完整地址（例如 https://emby.example.com:8920）"
+
+msgctxt "#30112"
+msgid "Username"
+msgstr "用户名"
+
+msgctxt "#30113"
+msgid "Emby account username"
+msgstr "Emby 登录用户名"
+
+msgctxt "#30114"
+msgid "Password"
+msgstr "密码"
+
+msgctxt "#30115"
+msgid "Emby account password"
+msgstr "Emby 登录密码"
+
+msgctxt "#30116"
+msgid "Device ID"
+msgstr "设备 ID"
+
+msgctxt "#30117"
+msgid "Unique client identifier auto-generated on first launch"
+msgstr "首次启动自动生成的唯一设备标识"
+
+msgctxt "#30120"
+msgid "Test connection"
+msgstr "测试连接"
+
+msgctxt "#30121"
+msgid "Verify server reachability and current session"
+msgstr "检查服务器连通性与当前登录会话"
+
+msgctxt "#30122"
+msgid "Manage servers & accounts"
+msgstr "管理多服务器与账号"
+
+msgctxt "#30123"
+msgid "Add, switch, or remove saved Emby server profiles"
+msgstr "添加、切换或删除已保存的 Emby 服务器配置"
+
+msgctxt "#30124"
+msgid "Clear cache & token"
+msgstr "清除缓存与会话"
+
+msgctxt "#30125"
+msgid "Clear cached access token and search history"
+msgstr "清除缓存的登录令牌与搜索历史"
+
+# 界面与智能视图设置 (30200-30233)
+msgctxt "#30200"
+msgid "Interface & Smart View"
+msgstr "界面与智能视图"
+
+msgctxt "#30201"
+msgid "Modern detail windows, cross-skin view memory, and library layout"
+msgstr "现代详情页、全皮肤视图记忆与媒体库浏览设置"
+
+msgctxt "#30202"
+msgid "Detail Page & Smart View"
+msgstr "详情页与智能视图"
+
+msgctxt "#30203"
+msgid "Lists & Sorting"
+msgstr "列表与排序"
+
+msgctxt "#30210"
+msgid "Detail browsing mode"
+msgstr "剧集与电影浏览模式"
+
+msgctxt "#30211"
+msgid "Choose how TV shows and movies open when selected"
+msgstr "选择点击剧集或电影时的打开方式"
+
+msgctxt "#30212"
+msgid "Modern Detail Window (WindowXML)"
+msgstr "现代详情页窗口（WindowXML）"
+
+msgctxt "#30213"
+msgid "Single-Season Auto-Skip Folder"
+msgstr "单季自动穿透文件夹"
+
+msgctxt "#30214"
+msgid "Classic Folder"
+msgstr "经典文件夹模式"
+
+msgctxt "#30215"
+msgid "Reopen detail window after playback"
+msgstr "播完后自动返回详情页"
+
+msgctxt "#30216"
+msgid "Automatically return to and refresh the detail window when playback stops"
+msgstr "播放停止或结束后自动重新打开并刷新详情页状态"
+
+msgctxt "#30217"
+msgid "Smart View memory mode"
+msgstr "智能视图记忆模式"
+
+msgctxt "#30218"
+msgid "Remember and synchronize view modes per content type across any Kodi skin"
+msgstr "按皮肤与内容分类自动记忆并同步视图布局，一次设置同类全统一"
+
+msgctxt "#30219"
+msgid "Off (Kodi Native)"
+msgstr "关闭（沿用 Kodi 原生）"
+
+msgctxt "#30220"
+msgid "Auto Learn & Sync (Recommended)"
+msgstr "自动学习并同步（推荐）"
+
+msgctxt "#30221"
+msgid "Lock Remembered Views"
+msgstr "锁定已记忆视图"
+
+msgctxt "#30222"
+msgid "View remembered skin views"
+msgstr "查看当前皮肤已记忆视图"
+
+msgctxt "#30223"
+msgid "Inspect remembered view IDs for the active Kodi skin"
+msgstr "查看当前皮肤下各内容分类已记录的视图 ID"
+
+msgctxt "#30224"
+msgid "Reset remembered views"
+msgstr "重置已记忆视图"
+
+msgctxt "#30225"
+msgid "Clear remembered Smart View preferences"
+msgstr "清空智能视图记忆偏好"
+
+msgctxt "#30226"
+msgid "Items per page"
+msgstr "每页条目数"
+
+msgctxt "#30227"
+msgid "Number of items loaded per library page"
+msgstr "媒体库每页加载的条目数量"
+
+msgctxt "#30228"
+msgid "Image quality"
+msgstr "海报与剧照画质"
+
+msgctxt "#30229"
+msgid "Requested artwork compression quality (50-100)"
+msgstr "向服务器请求图片时的压缩质量（50-100）"
+
+msgctxt "#30230"
+msgid "Default sort field"
+msgstr "默认排序方式"
+
+msgctxt "#30231"
+msgid "Default sort order for library views"
+msgstr "进入媒体库时的默认排序字段"
+
+msgctxt "#30232"
+msgid "Sort descending by default"
+msgstr "默认降序排列"
+
+msgctxt "#30233"
+msgid "When enabled, newest or highest-rated items appear first"
+msgstr "开启后最新入库或最高评分内容优先显示"
+
+# 播放与字幕设置 (30240-30263)
+msgctxt "#30240"
+msgid "Playback"
+msgstr "播放与字幕"
+
+msgctxt "#30241"
+msgid "Direct play, transcoding fallback, subtitles, and intro skip"
+msgstr "直连播放、转码回退、外挂字幕与片头跳过设置"
+
+msgctxt "#30242"
+msgid "Stream & Quality"
+msgstr "播放源与画质"
+
+msgctxt "#30243"
+msgid "Subtitles & Intro Skip"
+msgstr "字幕与片头跳过"
+
+msgctxt "#30244"
+msgid "Ask version when multiple sources exist"
+msgstr "多版本影片播放前选择版本"
+
+msgctxt "#30245"
+msgid "Show a detailed version picker before starting playback"
+msgstr "存在多个片源版本时弹出双行规格选择器"
+
+msgctxt "#30246"
+msgid "Enable HLS transcoding fallback"
+msgstr "启用 HLS 转码回退"
+
+msgctxt "#30247"
+msgid "Fall back to server HLS transcoding when exceeding bitrate or unsupported"
+msgstr "超出码率限制或无法直连时自动回退服务端 HLS 转码"
+
+msgctxt "#30248"
+msgid "Max streaming bitrate"
+msgstr "最大串流码率"
+
+msgctxt "#30249"
+msgid "Upper bitrate limit before triggering HLS transcoding"
+msgstr "超过该码率时触发 HLS 转码回退"
+
+msgctxt "#30250"
+msgid "Unlimited (Original)"
+msgstr "不限（原画直出）"
+
+msgctxt "#30251"
+msgid "80 Mbps"
+msgstr "80 Mbps"
+
+msgctxt "#30252"
+msgid "40 Mbps"
+msgstr "40 Mbps"
+
+msgctxt "#30253"
+msgid "20 Mbps"
+msgstr "20 Mbps"
+
+msgctxt "#30254"
+msgid "12 Mbps"
+msgstr "12 Mbps"
+
+msgctxt "#30255"
+msgid "8 Mbps"
+msgstr "8 Mbps"
+
+msgctxt "#30256"
+msgid "4 Mbps"
+msgstr "4 Mbps"
+
+msgctxt "#30257"
+msgid "Auto-load external subtitles"
+msgstr "自动加载外挂字幕"
+
+msgctxt "#30258"
+msgid "Attach external text subtitles from Emby automatically"
+msgstr "自动挂载 Emby 服务端的外挂文本字幕"
+
+msgctxt "#30259"
+msgid "Intro skip mode"
+msgstr "片头跳过模式"
+
+msgctxt "#30260"
+msgid "Behavior when Emby intro markers are detected during playback"
+msgstr "播放检测到 Emby 片头标记时的行为"
+
+msgctxt "#30261"
+msgid "Off"
+msgstr "关闭"
+
+msgctxt "#30262"
+msgid "Notify when intro starts"
+msgstr "进入片头时提示"
+
+msgctxt "#30263"
+msgid "Auto-skip intro"
+msgstr "自动跳过片头"
+
+# 高级选项 (30270-30278)
+msgctxt "#30270"
+msgid "Advanced"
+msgstr "高级选项"
+
+msgctxt "#30271"
+msgid "Network timeout, TLS certificate validation, and diagnostics"
+msgstr "网络超时、TLS 证书校验与调试日志"
+
+msgctxt "#30272"
+msgid "Network & Diagnostics"
+msgstr "网络与诊断"
+
+msgctxt "#30273"
+msgid "HTTP timeout (seconds)"
+msgstr "HTTP 超时时间（秒）"
+
+msgctxt "#30274"
+msgid "Maximum wait time for Emby API requests"
+msgstr "单次 Emby API 请求的最大等待秒数"
+
+msgctxt "#30275"
+msgid "Verify TLS certificates"
+msgstr "校验 TLS 证书"
+
+msgctxt "#30276"
+msgid "Disable only for self-signed LAN/NAS HTTPS certificates"
+msgstr "仅在使用局域网/NAS 自签名 HTTPS 证书时关闭"
+
+msgctxt "#30277"
+msgid "Enable debug logging"
+msgstr "启用调试日志"
+
+msgctxt "#30278"
+msgid "Write verbose diagnostic logs (tokens and passwords are never logged)"
+msgstr "输出详细调试日志（自动屏蔽令牌与密码）"
+
+# 首页与右键菜单 (30301-30333)
+msgctxt "#30301"
+msgid "Continue Watching"
+msgstr "继续观看"
+
+msgctxt "#30302"
+msgid "Next Up"
+msgstr "下一集"
+
+msgctxt "#30303"
+msgid "Recently Added"
+msgstr "最近添加"
+
+msgctxt "#30304"
+msgid "Favorites"
+msgstr "我的收藏"
+
+msgctxt "#30306"
+msgid "Search"
+msgstr "搜索"
+
+msgctxt "#30307"
+msgid "Servers & Accounts"
+msgstr "多服务器与账号管理"
+
+msgctxt "#30308"
+msgid "Settings & Smart View"
+msgstr "插件设置与智能视图"
+
+msgctxt "#30309"
+msgid "Mark as watched"
+msgstr "标记为已看"
+
+msgctxt "#30310"
+msgid "Mark as unwatched"
+msgstr "标记为未看"
+
+msgctxt "#30311"
+msgid "Add to favorites"
+msgstr "加入收藏"
+
+msgctxt "#30312"
+msgid "Remove from favorites"
+msgstr "取消收藏"
+
+msgctxt "#30314"
+msgid "Select Version"
+msgstr "选择版本"
+
+msgctxt "#30315"
+msgid "Go to Series"
+msgstr "转到剧集详情"
+
+msgctxt "#30320"
+msgid "Next Page ({0}-{1} of {2})"
+msgstr "下一页（第 {0}-{1} / 共 {2} 项）"
+
+msgctxt "#30325"
+msgid "New Search..."
+msgstr "新建搜索..."
+
+msgctxt "#30326"
+msgid "Clear Search History"
+msgstr "清空搜索历史"
+
+msgctxt "#30327"
+msgid "Search history cleared"
+msgstr "搜索历史已清空"
+
+msgctxt "#30330"
+msgid "+ Add Emby Server"
+msgstr "+ 添加 Emby 服务器"
+
+msgctxt "#30331"
+msgid "Remove a Saved Server"
+msgstr "删除已保存的服务器"
+
+msgctxt "#30332"
+msgid "Server profile removed"
+msgstr "已删除服务器配置"
+
+msgctxt "#30333"
+msgid "Switched to {0}"
+msgstr "已切换至 {0}"
+
+# 排序与多维筛选栏 (30401-30429)
+msgctxt "#30401"
+msgid "Date Added"
+msgstr "入库时间"
+
+msgctxt "#30402"
+msgid "Name"
+msgstr "名称"
+
+msgctxt "#30403"
+msgid "Release Date"
+msgstr "发行日期"
+
+msgctxt "#30404"
+msgid "Community Rating"
+msgstr "评分"
+
+msgctxt "#30405"
+msgid "Runtime"
+msgstr "时长"
+
+msgctxt "#30406"
+msgid "Random"
+msgstr "随机"
+
+msgctxt "#30410"
+msgid "All"
+msgstr "全部"
+
+msgctxt "#30411"
+msgid "Unwatched"
+msgstr "未看"
+
+msgctxt "#30412"
+msgid "Watched"
+msgstr "已看"
+
+msgctxt "#30413"
+msgid "Favorites Only"
+msgstr "仅收藏"
+
+msgctxt "#30415"
+msgid "Descending"
+msgstr "降序"
+
+msgctxt "#30416"
+msgid "Ascending"
+msgstr "升序"
+
+msgctxt "#30420"
+msgid "[Filter: {0} | Sort: {1}]"
+msgstr "[筛选：{0} | 排序：{1}]"
+
+msgctxt "#30421"
+msgid "Genre"
+msgstr "类型"
+
+msgctxt "#30422"
+msgid "Year"
+msgstr "年份"
+
+msgctxt "#30423"
+msgid "Status"
+msgstr "观看状态"
+
+msgctxt "#30424"
+msgid "Starts With (A-Z)"
+msgstr "首字母索引 (A-Z)"
+
+msgctxt "#30425"
+msgid "Sort By"
+msgstr "排序依据"
+
+msgctxt "#30426"
+msgid "Sort Order"
+msgstr "排序方向"
+
+msgctxt "#30427"
+msgid "Clear All Filters"
+msgstr "清空全部筛选"
+
+msgctxt "#30428"
+msgid "Apply Filters"
+msgstr "应用筛选"
+
+msgctxt "#30429"
+msgid "Filter & Sort"
+msgstr "多维筛选与排序"
+
+# 详情页、片头跳过与智能视图 (30501-30532)
+msgctxt "#30501"
+msgid "Intro Detected"
+msgstr "检测到片头"
+
+msgctxt "#30502"
+msgid "Skipped intro automatically"
+msgstr "已自动跳过片头"
+
+msgctxt "#30503"
+msgid "Intro segment (~{0}s remaining)"
+msgstr "当前为片头片段（剩余约 {0} 秒）"
+
+msgctxt "#30510"
+msgid "Play"
+msgstr "播放"
+
+msgctxt "#30511"
+msgid "Continue"
+msgstr "继续观看"
+
+msgctxt "#30513"
+msgid "More Like This"
+msgstr "相似推荐"
+
+msgctxt "#30514"
+msgid "Cast & Crew"
+msgstr "演职员表"
+
+msgctxt "#30515"
+msgid "Seasons"
+msgstr "季"
+
+msgctxt "#30516"
+msgid "Episodes"
+msgstr "剧集"
+
+msgctxt "#30517"
+msgid "Favorite"
+msgstr "收藏"
+
+msgctxt "#30518"
+msgid "★ Favorited"
+msgstr "★ 已收藏"
+
+msgctxt "#30519"
+msgid "Mark Watched"
+msgstr "标记已看"
+
+msgctxt "#30520"
+msgid "✓ Watched"
+msgstr "✓ 已看"
+
+msgctxt "#30525"
+msgid "No views remembered yet for skin {0}. Switch a view in any folder to teach Smart View."
+msgstr "当前皮肤（{0}）尚无视图记忆。在任意目录切换一次视图后即可自动记忆。"
+
+msgctxt "#30526"
+msgid "Remembered views for skin: {0}"
+msgstr "当前皮肤已记忆视图：{0}"
+
+msgctxt "#30527"
+msgid "Reset current skin ({0})"
+msgstr "仅重置当前皮肤（{0}）"
+
+msgctxt "#30528"
+msgid "Reset all skins"
+msgstr "重置全部皮肤视图记忆"
+
+msgctxt "#30529"
+msgid "Smart View preferences reset"
+msgstr "智能视图记忆已重置"
+
+msgctxt "#30530"
+msgid "No overview available."
+msgstr "暂无剧情简介。"
+
+msgctxt "#30531"
+msgid "Only one media version available"
+msgstr "当前影片仅有一个可用版本"
+
+msgctxt "#30532"
+msgid "Loading..."
+msgstr "正在加载..."
+
+# 状态与错误提示 (30901-30906)
+msgctxt "#30901"
+msgid "Authentication failed: {0}"
+msgstr "认证失败：{0}"
+
+msgctxt "#30902"
+msgid "Emby error: {0}"
+msgstr "Emby 错误：{0}"
+
+msgctxt "#30903"
+msgid "Connected to {0} (Emby {1})"
+msgstr "连接成功：{0}（Emby {1}）"
+
+msgctxt "#30905"
+msgid "Network error: {0}"
+msgstr "网络错误：{0}"
+
+msgctxt "#30906"
+msgid "Cache and session token cleared"
+msgstr "缓存与会话令牌已清除"

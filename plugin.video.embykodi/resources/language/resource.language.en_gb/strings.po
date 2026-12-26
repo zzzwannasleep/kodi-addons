@@ -1,0 +1,611 @@
+# Kodi Media Center language file
+# Addon Name: Emby-Ver.Kodi (feat.Lin)
+# Addon id: plugin.video.embykodi
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: en_GB\n"
+
+msgctxt "#30001"
+msgid "Emby-Ver.Kodi (feat.Lin)"
+msgstr ""
+
+# Account & Server Settings (30100-30125)
+msgctxt "#30100"
+msgid "Server & Account"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Configure Emby server connections and credentials"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Connection"
+msgstr ""
+
+msgctxt "#30103"
+msgid "Quick Actions & Multi-Server"
+msgstr ""
+
+msgctxt "#30110"
+msgid "Server URL"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Full URL of your Emby server (e.g. https://emby.example.com:8920)"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Username"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Emby account username"
+msgstr ""
+
+msgctxt "#30114"
+msgid "Password"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Emby account password"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Device ID"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Unique client identifier auto-generated on first launch"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Test connection"
+msgstr ""
+
+msgctxt "#30121"
+msgid "Verify server reachability and current session"
+msgstr ""
+
+msgctxt "#30122"
+msgid "Manage servers & accounts"
+msgstr ""
+
+msgctxt "#30123"
+msgid "Add, switch, or remove saved Emby server profiles"
+msgstr ""
+
+msgctxt "#30124"
+msgid "Clear cache & token"
+msgstr ""
+
+msgctxt "#30125"
+msgid "Clear cached access token and search history"
+msgstr ""
+
+# Interface & Smart View Settings (30200-30233)
+msgctxt "#30200"
+msgid "Interface & Smart View"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Modern detail windows, cross-skin view memory, and library layout"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Detail Page & Smart View"
+msgstr ""
+
+msgctxt "#30203"
+msgid "Lists & Sorting"
+msgstr ""
+
+msgctxt "#30210"
+msgid "Detail browsing mode"
+msgstr ""
+
+msgctxt "#30211"
+msgid "Choose how TV shows and movies open when selected"
+msgstr ""
+
+msgctxt "#30212"
+msgid "Modern Detail Window (WindowXML)"
+msgstr ""
+
+msgctxt "#30213"
+msgid "Single-Season Auto-Skip Folder"
+msgstr ""
+
+msgctxt "#30214"
+msgid "Classic Folder"
+msgstr ""
+
+msgctxt "#30215"
+msgid "Reopen detail window after playback"
+msgstr ""
+
+msgctxt "#30216"
+msgid "Automatically return to and refresh the detail window when playback stops"
+msgstr ""
+
+msgctxt "#30217"
+msgid "Smart View memory mode"
+msgstr ""
+
+msgctxt "#30218"
+msgid "Remember and synchronize view modes per content type across any Kodi skin"
+msgstr ""
+
+msgctxt "#30219"
+msgid "Off (Kodi Native)"
+msgstr ""
+
+msgctxt "#30220"
+msgid "Auto Learn & Sync (Recommended)"
+msgstr ""
+
+msgctxt "#30221"
+msgid "Lock Remembered Views"
+msgstr ""
+
+msgctxt "#30222"
+msgid "View remembered skin views"
+msgstr ""
+
+msgctxt "#30223"
+msgid "Inspect remembered view IDs for the active Kodi skin"
+msgstr ""
+
+msgctxt "#30224"
+msgid "Reset remembered views"
+msgstr ""
+
+msgctxt "#30225"
+msgid "Clear remembered Smart View preferences"
+msgstr ""
+
+msgctxt "#30226"
+msgid "Items per page"
+msgstr ""
+
+msgctxt "#30227"
+msgid "Number of items loaded per library page"
+msgstr ""
+
+msgctxt "#30228"
+msgid "Image quality"
+msgstr ""
+
+msgctxt "#30229"
+msgid "Requested artwork compression quality (50-100)"
+msgstr ""
+
+msgctxt "#30230"
+msgid "Default sort field"
+msgstr ""
+
+msgctxt "#30231"
+msgid "Default sort order for library views"
+msgstr ""
+
+msgctxt "#30232"
+msgid "Sort descending by default"
+msgstr ""
+
+msgctxt "#30233"
+msgid "When enabled, newest or highest-rated items appear first"
+msgstr ""
+
+# Playback & Subtitles Settings (30240-30263)
+msgctxt "#30240"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30241"
+msgid "Direct play, transcoding fallback, subtitles, and intro skip"
+msgstr ""
+
+msgctxt "#30242"
+msgid "Stream & Quality"
+msgstr ""
+
+msgctxt "#30243"
+msgid "Subtitles & Intro Skip"
+msgstr ""
+
+msgctxt "#30244"
+msgid "Ask version when multiple sources exist"
+msgstr ""
+
+msgctxt "#30245"
+msgid "Show a detailed version picker before starting playback"
+msgstr ""
+
+msgctxt "#30246"
+msgid "Enable HLS transcoding fallback"
+msgstr ""
+
+msgctxt "#30247"
+msgid "Fall back to server HLS transcoding when exceeding bitrate or unsupported"
+msgstr ""
+
+msgctxt "#30248"
+msgid "Max streaming bitrate"
+msgstr ""
+
+msgctxt "#30249"
+msgid "Upper bitrate limit before triggering HLS transcoding"
+msgstr ""
+
+msgctxt "#30250"
+msgid "Unlimited (Original)"
+msgstr ""
+
+msgctxt "#30251"
+msgid "80 Mbps"
+msgstr ""
+
+msgctxt "#30252"
+msgid "40 Mbps"
+msgstr ""
+
+msgctxt "#30253"
+msgid "20 Mbps"
+msgstr ""
+
+msgctxt "#30254"
+msgid "12 Mbps"
+msgstr ""
+
+msgctxt "#30255"
+msgid "8 Mbps"
+msgstr ""
+
+msgctxt "#30256"
+msgid "4 Mbps"
+msgstr ""
+
+msgctxt "#30257"
+msgid "Auto-load external subtitles"
+msgstr ""
+
+msgctxt "#30258"
+msgid "Attach external text subtitles from Emby automatically"
+msgstr ""
+
+msgctxt "#30259"
+msgid "Intro skip mode"
+msgstr ""
+
+msgctxt "#30260"
+msgid "Behavior when Emby intro markers are detected during playback"
+msgstr ""
+
+msgctxt "#30261"
+msgid "Off"
+msgstr ""
+
+msgctxt "#30262"
+msgid "Notify when intro starts"
+msgstr ""
+
+msgctxt "#30263"
+msgid "Auto-skip intro"
+msgstr ""
+
+# Advanced Settings (30270-30278)
+msgctxt "#30270"
+msgid "Advanced"
+msgstr ""
+
+msgctxt "#30271"
+msgid "Network timeout, TLS certificate validation, and diagnostics"
+msgstr ""
+
+msgctxt "#30272"
+msgid "Network & Diagnostics"
+msgstr ""
+
+msgctxt "#30273"
+msgid "HTTP timeout (seconds)"
+msgstr ""
+
+msgctxt "#30274"
+msgid "Maximum wait time for Emby API requests"
+msgstr ""
+
+msgctxt "#30275"
+msgid "Verify TLS certificates"
+msgstr ""
+
+msgctxt "#30276"
+msgid "Disable only for self-signed LAN/NAS HTTPS certificates"
+msgstr ""
+
+msgctxt "#30277"
+msgid "Enable debug logging"
+msgstr ""
+
+msgctxt "#30278"
+msgid "Write verbose diagnostic logs (tokens and passwords are never logged)"
+msgstr ""
+
+# Home Hub & Context Menus (30301-30333)
+msgctxt "#30301"
+msgid "Continue Watching"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Next Up"
+msgstr ""
+
+msgctxt "#30303"
+msgid "Recently Added"
+msgstr ""
+
+msgctxt "#30304"
+msgid "Favorites"
+msgstr ""
+
+msgctxt "#30306"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30307"
+msgid "Servers & Accounts"
+msgstr ""
+
+msgctxt "#30308"
+msgid "Settings & Smart View"
+msgstr ""
+
+msgctxt "#30309"
+msgid "Mark as watched"
+msgstr ""
+
+msgctxt "#30310"
+msgid "Mark as unwatched"
+msgstr ""
+
+msgctxt "#30311"
+msgid "Add to favorites"
+msgstr ""
+
+msgctxt "#30312"
+msgid "Remove from favorites"
+msgstr ""
+
+msgctxt "#30314"
+msgid "Select Version"
+msgstr ""
+
+msgctxt "#30315"
+msgid "Go to Series"
+msgstr ""
+
+msgctxt "#30320"
+msgid "Next Page ({0}-{1} of {2})"
+msgstr ""
+
+msgctxt "#30325"
+msgid "New Search..."
+msgstr ""
+
+msgctxt "#30326"
+msgid "Clear Search History"
+msgstr ""
+
+msgctxt "#30327"
+msgid "Search history cleared"
+msgstr ""
+
+msgctxt "#30330"
+msgid "+ Add Emby Server"
+msgstr ""
+
+msgctxt "#30331"
+msgid "Remove a Saved Server"
+msgstr ""
+
+msgctxt "#30332"
+msgid "Server profile removed"
+msgstr ""
+
+msgctxt "#30333"
+msgid "Switched to {0}"
+msgstr ""
+
+# Sort & Filter Bar (30401-30429)
+msgctxt "#30401"
+msgid "Date Added"
+msgstr ""
+
+msgctxt "#30402"
+msgid "Name"
+msgstr ""
+
+msgctxt "#30403"
+msgid "Release Date"
+msgstr ""
+
+msgctxt "#30404"
+msgid "Community Rating"
+msgstr ""
+
+msgctxt "#30405"
+msgid "Runtime"
+msgstr ""
+
+msgctxt "#30406"
+msgid "Random"
+msgstr ""
+
+msgctxt "#30410"
+msgid "All"
+msgstr ""
+
+msgctxt "#30411"
+msgid "Unwatched"
+msgstr ""
+
+msgctxt "#30412"
+msgid "Watched"
+msgstr ""
+
+msgctxt "#30413"
+msgid "Favorites Only"
+msgstr ""
+
+msgctxt "#30415"
+msgid "Descending"
+msgstr ""
+
+msgctxt "#30416"
+msgid "Ascending"
+msgstr ""
+
+msgctxt "#30420"
+msgid "[Filter: {0} | Sort: {1}]"
+msgstr ""
+
+msgctxt "#30421"
+msgid "Genre"
+msgstr ""
+
+msgctxt "#30422"
+msgid "Year"
+msgstr ""
+
+msgctxt "#30423"
+msgid "Status"
+msgstr ""
+
+msgctxt "#30424"
+msgid "Starts With (A-Z)"
+msgstr ""
+
+msgctxt "#30425"
+msgid "Sort By"
+msgstr ""
+
+msgctxt "#30426"
+msgid "Sort Order"
+msgstr ""
+
+msgctxt "#30427"
+msgid "Clear All Filters"
+msgstr ""
+
+msgctxt "#30428"
+msgid "Apply Filters"
+msgstr ""
+
+msgctxt "#30429"
+msgid "Filter & Sort"
+msgstr ""
+
+# Detail Dialog, Intro Skip & Smart View (30501-30532)
+msgctxt "#30501"
+msgid "Intro Detected"
+msgstr ""
+
+msgctxt "#30502"
+msgid "Skipped intro automatically"
+msgstr ""
+
+msgctxt "#30503"
+msgid "Intro segment (~{0}s remaining)"
+msgstr ""
+
+msgctxt "#30510"
+msgid "Play"
+msgstr ""
+
+msgctxt "#30511"
+msgid "Continue"
+msgstr ""
+
+msgctxt "#30513"
+msgid "More Like This"
+msgstr ""
+
+msgctxt "#30514"
+msgid "Cast & Crew"
+msgstr ""
+
+msgctxt "#30515"
+msgid "Seasons"
+msgstr ""
+
+msgctxt "#30516"
+msgid "Episodes"
+msgstr ""
+
+msgctxt "#30517"
+msgid "Favorite"
+msgstr ""
+
+msgctxt "#30518"
+msgid "★ Favorited"
+msgstr ""
+
+msgctxt "#30519"
+msgid "Mark Watched"
+msgstr ""
+
+msgctxt "#30520"
+msgid "✓ Watched"
+msgstr ""
+
+msgctxt "#30525"
+msgid "No views remembered yet for skin {0}. Switch a view in any folder to teach Smart View."
+msgstr ""
+
+msgctxt "#30526"
+msgid "Remembered views for skin: {0}"
+msgstr ""
+
+msgctxt "#30527"
+msgid "Reset current skin ({0})"
+msgstr ""
+
+msgctxt "#30528"
+msgid "Reset all skins"
+msgstr ""
+
+msgctxt "#30529"
+msgid "Smart View preferences reset"
+msgstr ""
+
+msgctxt "#30530"
+msgid "No overview available."
+msgstr ""
+
+msgctxt "#30531"
+msgid "Only one media version available"
+msgstr ""
+
+msgctxt "#30532"
+msgid "Loading..."
+msgstr ""
+
+# Status & Error Messages (30901-30906)
+msgctxt "#30901"
+msgid "Authentication failed: {0}"
+msgstr ""
+
+msgctxt "#30902"
+msgid "Emby error: {0}"
+msgstr ""
+
+msgctxt "#30903"
+msgid "Connected to {0} (Emby {1})"
+msgstr ""
+
+msgctxt "#30905"
+msgid "Network error: {0}"
+msgstr ""
+
+msgctxt "#30906"
+msgid "Cache and session token cleared"
+msgstr ""

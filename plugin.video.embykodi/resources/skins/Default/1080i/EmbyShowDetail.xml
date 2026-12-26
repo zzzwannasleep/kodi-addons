@@ -1,0 +1,494 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<window>
+  <defaultcontrol always="true">2001</defaultcontrol>
+  <controls>
+    <!-- Full-bleed Backdrop -->
+    <control type="image" id="100">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <aspectratio>scale</aspectratio>
+      <texture background="true">$INFO[Window.Property(fanart)]</texture>
+    </control>
+
+    <!-- Dark Cinema Vignette Overlay -->
+    <control type="image" id="101">
+      <left>0</left>
+      <top>0</top>
+      <width>1920</width>
+      <height>1080</height>
+      <texture>panel_dark.png</texture>
+    </control>
+
+    <!-- Poster Card -->
+    <control type="image" id="110">
+      <left>72</left>
+      <top>52</top>
+      <width>220</width>
+      <height>330</height>
+      <aspectratio>scale</aspectratio>
+      <texture background="true">$INFO[Window.Property(poster)]</texture>
+    </control>
+
+    <!-- Title & Metadata Header -->
+    <control type="label" id="120">
+      <left>324</left>
+      <top>52</top>
+      <width>1520</width>
+      <height>56</height>
+      <font>font14</font>
+      <textcolor>FFFFFFFF</textcolor>
+      <label>[B]$INFO[Window.Property(title)][/B]</label>
+    </control>
+
+    <control type="label" id="121">
+      <left>324</left>
+      <top>110</top>
+      <width>1520</width>
+      <height>34</height>
+      <font>font12</font>
+      <textcolor>FFD0D8E8</textcolor>
+      <label>$INFO[Window.Property(meta_line)]</label>
+    </control>
+
+    <control type="label" id="122">
+      <left>324</left>
+      <top>146</top>
+      <width>1520</width>
+      <height>30</height>
+      <font>font12</font>
+      <textcolor>FF52D1FF</textcolor>
+      <label>$INFO[Window.Property(badges_line)]</label>
+    </control>
+
+    <control type="textbox" id="123">
+      <left>324</left>
+      <top>182</top>
+      <width>1500</width>
+      <height>112</height>
+      <font>font12</font>
+      <textcolor>FFE2E6F0</textcolor>
+      <label>$INFO[Window.Property(overview)]</label>
+    </control>
+
+    <!-- Status Line -->
+    <control type="label" id="124">
+      <left>1520</left>
+      <top>56</top>
+      <width>330</width>
+      <height>32</height>
+      <align>right</align>
+      <font>font12</font>
+      <textcolor>FF90CAF9</textcolor>
+      <label>$INFO[Window.Property(status_line)]</label>
+    </control>
+
+    <!-- Primary Action Buttons Row -->
+    <control type="grouplist" id="2000">
+      <left>324</left>
+      <top>314</top>
+      <width>1500</width>
+      <height>64</height>
+      <orientation>horizontal</orientation>
+      <itemgap>18</itemgap>
+      <ondown>1001</ondown>
+
+      <control type="button" id="2001">
+        <width>320</width>
+        <height>58</height>
+        <align>center</align>
+        <aligny>center</aligny>
+        <font>font13</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF0B101B</focusedcolor>
+        <texturefocus>panel_focus.png</texturefocus>
+        <texturenofocus>panel_card.png</texturenofocus>
+        <label>[B]▶  $INFO[Window.Property(btn_play)][/B]</label>
+      </control>
+
+      <control type="button" id="2002">
+        <width>200</width>
+        <height>58</height>
+        <align>center</align>
+        <aligny>center</aligny>
+        <font>font12</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF0B101B</focusedcolor>
+        <texturefocus>panel_focus.png</texturefocus>
+        <texturenofocus>panel_card.png</texturenofocus>
+        <label>$INFO[Window.Property(btn_favorite)]</label>
+      </control>
+
+      <control type="button" id="2003">
+        <width>200</width>
+        <height>58</height>
+        <align>center</align>
+        <aligny>center</aligny>
+        <font>font12</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF0B101B</focusedcolor>
+        <texturefocus>panel_focus.png</texturefocus>
+        <texturenofocus>panel_card.png</texturenofocus>
+        <label>$INFO[Window.Property(btn_watched)]</label>
+      </control>
+
+      <control type="button" id="2004">
+        <width>220</width>
+        <height>58</height>
+        <align>center</align>
+        <aligny>center</aligny>
+        <font>font12</font>
+        <textcolor>FFFFFFFF</textcolor>
+        <focusedcolor>FF0B101B</focusedcolor>
+        <texturefocus>panel_focus.png</texturefocus>
+        <texturenofocus>panel_card.png</texturenofocus>
+        <label>$INFO[Window.Property(btn_version)]</label>
+      </control>
+    </control>
+
+    <!-- Season Tabs Horizontal List (id=1001) -->
+    <control type="list" id="1001">
+      <left>72</left>
+      <top>404</top>
+      <width>1776</width>
+      <height>54</height>
+      <orientation>horizontal</orientation>
+      <onup>2000</onup>
+      <ondown>1002</ondown>
+      <itemlayout width="230" height="54">
+        <control type="image">
+          <left>0</left>
+          <top>4</top>
+          <width>216</width>
+          <height>46</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="label">
+          <left>10</left>
+          <top>4</top>
+          <width>196</width>
+          <height>46</height>
+          <align>center</align>
+          <aligny>center</aligny>
+          <font>font12</font>
+          <textcolor>FFCFD8E6</textcolor>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+      </itemlayout>
+      <focusedlayout width="230" height="54">
+        <control type="image">
+          <visible>Control.HasFocus(1001)</visible>
+          <left>0</left>
+          <top>4</top>
+          <width>216</width>
+          <height>46</height>
+          <texture>panel_focus.png</texture>
+        </control>
+        <control type="image">
+          <visible>!Control.HasFocus(1001)</visible>
+          <left>0</left>
+          <top>4</top>
+          <width>216</width>
+          <height>46</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="label">
+          <visible>Control.HasFocus(1001)</visible>
+          <left>10</left>
+          <top>4</top>
+          <width>196</width>
+          <height>46</height>
+          <align>center</align>
+          <aligny>center</aligny>
+          <font>font12</font>
+          <textcolor>FF0B101B</textcolor>
+          <label>[B]$INFO[ListItem.Label][/B]</label>
+        </control>
+        <control type="label">
+          <visible>!Control.HasFocus(1001)</visible>
+          <left>10</left>
+          <top>4</top>
+          <width>196</width>
+          <height>46</height>
+          <align>center</align>
+          <aligny>center</aligny>
+          <font>font12</font>
+          <textcolor>FF52D1FF</textcolor>
+          <label>[B]$INFO[ListItem.Label][/B]</label>
+        </control>
+      </focusedlayout>
+    </control>
+
+    <!-- Episode Cards Horizontal List (id=1002) -->
+    <control type="list" id="1002">
+      <left>72</left>
+      <top>472</top>
+      <width>1776</width>
+      <height>278</height>
+      <orientation>horizontal</orientation>
+      <onup>1001</onup>
+      <ondown>1003</ondown>
+      <itemlayout width="368" height="278">
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>352</width>
+          <height>268</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="image">
+          <left>8</left>
+          <top>8</top>
+          <width>336</width>
+          <height>188</height>
+          <aspectratio>scale</aspectratio>
+          <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <left>304</left>
+          <top>14</top>
+          <width>34</width>
+          <height>30</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FF52E5A8</textcolor>
+          <label>[B]$INFO[ListItem.Property(watched_badge)][/B]</label>
+        </control>
+        <control type="label">
+          <left>12</left>
+          <top>200</top>
+          <width>328</width>
+          <height>32</height>
+          <font>font12</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <left>12</left>
+          <top>232</top>
+          <width>328</width>
+          <height>28</height>
+          <font>font12</font>
+          <textcolor>FFAAB4C8</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </itemlayout>
+      <focusedlayout width="368" height="278">
+        <control type="image">
+          <visible>Control.HasFocus(1002)</visible>
+          <left>0</left>
+          <top>0</top>
+          <width>352</width>
+          <height>268</height>
+          <texture>panel_focus.png</texture>
+        </control>
+        <control type="image">
+          <visible>!Control.HasFocus(1002)</visible>
+          <left>0</left>
+          <top>0</top>
+          <width>352</width>
+          <height>268</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="image">
+          <left>8</left>
+          <top>8</top>
+          <width>336</width>
+          <height>188</height>
+          <aspectratio>scale</aspectratio>
+          <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <left>304</left>
+          <top>14</top>
+          <width>34</width>
+          <height>30</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FF52E5A8</textcolor>
+          <label>[B]$INFO[ListItem.Property(watched_badge)][/B]</label>
+        </control>
+        <control type="label">
+          <visible>Control.HasFocus(1002)</visible>
+          <left>12</left>
+          <top>200</top>
+          <width>328</width>
+          <height>32</height>
+          <font>font12</font>
+          <textcolor>FF0B101B</textcolor>
+          <label>[B]$INFO[ListItem.Label][/B]</label>
+        </control>
+        <control type="label">
+          <visible>!Control.HasFocus(1002)</visible>
+          <left>12</left>
+          <top>200</top>
+          <width>328</width>
+          <height>32</height>
+          <font>font12</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <visible>Control.HasFocus(1002)</visible>
+          <left>12</left>
+          <top>232</top>
+          <width>328</width>
+          <height>28</height>
+          <font>font12</font>
+          <textcolor>FF1A2233</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+        <control type="label">
+          <visible>!Control.HasFocus(1002)</visible>
+          <left>12</left>
+          <top>232</top>
+          <width>328</width>
+          <height>28</height>
+          <font>font12</font>
+          <textcolor>FFAAB4C8</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </focusedlayout>
+    </control>
+
+    <!-- Focused Episode Overview Bar -->
+    <control type="label" id="130">
+      <left>72</left>
+      <top>754</top>
+      <width>1776</width>
+      <height>34</height>
+      <font>font12</font>
+      <textcolor>FFD0D8E8</textcolor>
+      <label>$INFO[Container(1002).ListItem.Property(overview)]</label>
+    </control>
+
+    <!-- Cast Section Header -->
+    <control type="label" id="135">
+      <left>72</left>
+      <top>796</top>
+      <width>600</width>
+      <height>30</height>
+      <font>font12</font>
+      <textcolor>FF90CAF9</textcolor>
+      <label>[B]$INFO[Window.Property(section_cast)][/B]</label>
+    </control>
+
+    <!-- Cast Horizontal Row (id=1003) -->
+    <control type="list" id="1003">
+      <left>72</left>
+      <top>832</top>
+      <width>1776</width>
+      <height>216</height>
+      <orientation>horizontal</orientation>
+      <onup>1002</onup>
+      <itemlayout width="176" height="216">
+        <control type="image">
+          <left>0</left>
+          <top>0</top>
+          <width>162</width>
+          <height>206</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="image">
+          <left>6</left>
+          <top>6</top>
+          <width>150</width>
+          <height>142</height>
+          <aspectratio>scale</aspectratio>
+          <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <left>8</left>
+          <top>152</top>
+          <width>146</width>
+          <height>26</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <left>8</left>
+          <top>176</top>
+          <width>146</width>
+          <height>24</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FFAAB4C8</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </itemlayout>
+      <focusedlayout width="176" height="216">
+        <control type="image">
+          <visible>Control.HasFocus(1003)</visible>
+          <left>0</left>
+          <top>0</top>
+          <width>162</width>
+          <height>206</height>
+          <texture>panel_focus.png</texture>
+        </control>
+        <control type="image">
+          <visible>!Control.HasFocus(1003)</visible>
+          <left>0</left>
+          <top>0</top>
+          <width>162</width>
+          <height>206</height>
+          <texture>panel_card.png</texture>
+        </control>
+        <control type="image">
+          <left>6</left>
+          <top>6</top>
+          <width>150</width>
+          <height>142</height>
+          <aspectratio>scale</aspectratio>
+          <texture background="true">$INFO[ListItem.Art(thumb)]</texture>
+        </control>
+        <control type="label">
+          <visible>Control.HasFocus(1003)</visible>
+          <left>8</left>
+          <top>152</top>
+          <width>146</width>
+          <height>26</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FF0B101B</textcolor>
+          <label>[B]$INFO[ListItem.Label][/B]</label>
+        </control>
+        <control type="label">
+          <visible>!Control.HasFocus(1003)</visible>
+          <left>8</left>
+          <top>152</top>
+          <width>146</width>
+          <height>26</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FFFFFFFF</textcolor>
+          <label>$INFO[ListItem.Label]</label>
+        </control>
+        <control type="label">
+          <visible>Control.HasFocus(1003)</visible>
+          <left>8</left>
+          <top>176</top>
+          <width>146</width>
+          <height>24</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FF1A2233</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+        <control type="label">
+          <visible>!Control.HasFocus(1003)</visible>
+          <left>8</left>
+          <top>176</top>
+          <width>146</width>
+          <height>24</height>
+          <align>center</align>
+          <font>font12</font>
+          <textcolor>FFAAB4C8</textcolor>
+          <label>$INFO[ListItem.Label2]</label>
+        </control>
+      </focusedlayout>
+    </control>
+  </controls>
+</window>

@@ -8,3 +8,6 @@ __pycache__/
 .smoke_profile/
 repo/
 docs/
+.codegraph/
+kodi-*/
+kodi-*.exe

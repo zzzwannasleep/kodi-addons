@@ -1,0 +1,1164 @@
+# Kodi Media Center language file
+# Addon Name: UHDNow
+# Addon id: plugin.video.uhdnow
+# Addon Provider: uhd-kodi
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.uhdnow\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "#30001"
+msgid "Normal Hall"
+msgstr "普通馆"
+
+msgctxt "#30002"
+msgid "Anime Hall"
+msgstr "动漫馆"
+
+msgctxt "#30003"
+msgid "Switch Hall"
+msgstr "切换馆别"
+
+msgctxt "#30004"
+msgid "Continue Watching & Next Up"
+msgstr "继续观看与下一集"
+
+msgctxt "#30005"
+msgid "Hot & Trending"
+msgstr "热门榜单"
+
+msgctxt "#30006"
+msgid "Airing Calendar"
+msgstr "放送日历"
+
+msgctxt "#30007"
+msgid "Movies"
+msgstr "电影"
+
+msgctxt "#30008"
+msgid "TV Shows"
+msgstr "剧集"
+
+msgctxt "#30009"
+msgid "Browse by Genre"
+msgstr "按类型浏览"
+
+msgctxt "#30010"
+msgid "Search"
+msgstr "搜索"
+
+msgctxt "#30011"
+msgid "My Favourites"
+msgstr "我的收藏"
+
+msgctxt "#30012"
+msgid "Account, Plan & Lines"
+msgstr "账号、套餐与线路"
+
+msgctxt "#30013"
+msgid "Settings"
+msgstr "插件设置"
+
+msgctxt "#30014"
+msgid "Next Page (%d)"
+msgstr "下一页 (第 %d 页)"
+
+msgctxt "#30015"
+msgid "Manage Library Collections"
+msgstr "管理片库集合"
+
+msgctxt "#30016"
+msgid "No visible collections in this hall"
+msgstr "当前馆未显示任何集合"
+
+msgctxt "#30017"
+msgid "[%s] Switch to %s"
+msgstr "[%s] 切换至%s"
+
+msgctxt "#30018"
+msgid "Switch for this session only"
+msgstr "仅本次浏览切换"
+
+msgctxt "#30019"
+msgid "Switch and set as account default"
+msgstr "切换并设为账号默认"
+
+msgctxt "#30020"
+msgid "Hall switched to %s"
+msgstr "已切换至%s"
+
+msgctxt "#30021"
+msgid "All"
+msgstr "全部"
+
+msgctxt "#30022"
+msgid "Filter: %s"
+msgstr "筛选: %s"
+
+msgctxt "#30023"
+msgid "Sort: %s %s"
+msgstr "排序: %s %s"
+
+msgctxt "#30024"
+msgid "Continue Watching"
+msgstr "继续观看"
+
+msgctxt "#30025"
+msgid "Next Up"
+msgstr "下一集"
+
+msgctxt "#30026"
+msgid "[Next Up] %s"
+msgstr "[下一集] %s"
+
+msgctxt "#30027"
+msgid "Today"
+msgstr "今日"
+
+msgctxt "#30028"
+msgid "[Estimated] %s"
+msgstr "[预计] %s"
+
+msgctxt "#30029"
+msgid "Airs: %s"
+msgstr "播出: %s"
+
+msgctxt "#30030"
+msgid "Monday"
+msgstr "周一"
+
+msgctxt "#30031"
+msgid "Tuesday"
+msgstr "周二"
+
+msgctxt "#30032"
+msgid "Wednesday"
+msgstr "周三"
+
+msgctxt "#30033"
+msgid "Thursday"
+msgstr "周四"
+
+msgctxt "#30034"
+msgid "Friday"
+msgstr "周五"
+
+msgctxt "#30035"
+msgid "Saturday"
+msgstr "周六"
+
+msgctxt "#30036"
+msgid "Sunday"
+msgstr "周日"
+
+msgctxt "#30037"
+msgid "Specials"
+msgstr "特别篇"
+
+msgctxt "#30038"
+msgid "Season %d"
+msgstr "第 %d 季"
+
+msgctxt "#30039"
+msgid "Episode %d"
+msgstr "第 %d 集"
+
+msgctxt "#30040"
+msgid "New Keyword Search"
+msgstr "新建关键词搜索"
+
+msgctxt "#30041"
+msgid "Search by TMDB ID"
+msgstr "按 TMDB ID 精确搜索"
+
+msgctxt "#30042"
+msgid "Clear Search History"
+msgstr "清空搜索历史"
+
+msgctxt "#30043"
+msgid "Enter title or keyword"
+msgstr "输入片名或关键词"
+
+msgctxt "#30044"
+msgid "Enter numeric TMDB ID"
+msgstr "输入数字 TMDB ID"
+
+msgctxt "#30045"
+msgid "Invalid TMDB ID"
+msgstr "无效的 TMDB ID"
+
+msgctxt "#30046"
+msgid "Results truncated; refine query or filter by type"
+msgstr "结果已截断，请补充关键词或按类型筛选"
+
+msgctxt "#30047"
+msgid "No results for \"%s\""
+msgstr "未找到与“%s”匹配的作品"
+
+msgctxt "#30048"
+msgid "Favourite Movies"
+msgstr "收藏电影"
+
+msgctxt "#30049"
+msgid "Favourite TV Shows"
+msgstr "收藏剧集"
+
+msgctxt "#30050"
+msgid "Favourite People"
+msgstr "收藏人物"
+
+msgctxt "#30051"
+msgid "Director"
+msgstr "导演"
+
+msgctxt "#30052"
+msgid "Actor"
+msgstr "演员"
+
+msgctxt "#30053"
+msgid "All Cast & Crew"
+msgstr "全部演职员"
+
+msgctxt "#30054"
+msgid "Directors Only"
+msgstr "仅导演"
+
+msgctxt "#30055"
+msgid "Actors Only"
+msgstr "仅演员"
+
+msgctxt "#30056"
+msgid "as %s"
+msgstr "饰 %s"
+
+msgctxt "#30057"
+msgid "Favourite Person"
+msgstr "收藏人物"
+
+msgctxt "#30058"
+msgid "Unfavourite Person"
+msgstr "取消收藏人物"
+
+msgctxt "#30059"
+msgid "Pagination expired; returning to page 1"
+msgstr "分页状态已过期，已回到第一页"
+
+msgctxt "#30060"
+msgid "Continue Scanning"
+msgstr "继续向后扫描"
+
+msgctxt "#30061"
+msgid "Multi-version (%d)"
+msgstr "多版本 (%d)"
+
+msgctxt "#30062"
+msgid "Resume %s (%d%%)"
+msgstr "继续观看 %s (%d%%)"
+
+msgctxt "#30063"
+msgid "Play Next %s"
+msgstr "播放下一集 %s"
+
+msgctxt "#30064"
+msgid "Ascending"
+msgstr "升序"
+
+msgctxt "#30065"
+msgid "Descending"
+msgstr "降序"
+
+msgctxt "#30066"
+msgid "Choose Sort & Filter"
+msgstr "选择排序与筛选"
+
+msgctxt "#30100"
+msgid "Account"
+msgstr "账号与登录"
+
+msgctxt "#30101"
+msgid "Authentication & Server"
+msgstr "服务器与认证"
+
+msgctxt "#30102"
+msgid "Account Actions"
+msgstr "账号操作"
+
+msgctxt "#30110"
+msgid "API Base URL"
+msgstr "API 入口地址"
+
+msgctxt "#30111"
+msgid "Initial UHD Stream API address (e.g. https://example.com)"
+msgstr "初始 UHD 流媒体 API 地址（如 https://example.com）"
+
+msgctxt "#30112"
+msgid "Access Domain (auto)"
+msgstr "当前接入域名（自动）"
+
+msgctxt "#30113"
+msgid "Active access domain selected from the line list"
+msgstr "从线路列表自动选定的接入域名"
+
+msgctxt "#30115"
+msgid "Sign In with 8-Digit Code"
+msgstr "使用 8 位登录码登录"
+
+msgctxt "#30116"
+msgid "Generate an 8-digit code in the web user center and enter it here"
+msgstr "在网页用户中心生成 8 位登录码并在此输入"
+
+msgctxt "#30117"
+msgid "Username"
+msgstr "用户名"
+
+msgctxt "#30118"
+msgid "Media client username for password login"
+msgstr "账密登录用户名"
+
+msgctxt "#30119"
+msgid "Password"
+msgstr "密码"
+
+msgctxt "#30120"
+msgid "Media client password"
+msgstr "媒体客户端密码"
+
+msgctxt "#30121"
+msgid "Test Connection"
+msgstr "测试连接"
+
+msgctxt "#30122"
+msgid "Verify token, subscription, and active line"
+msgstr "校验凭证、订阅状态与当前线路连通性"
+
+msgctxt "#30123"
+msgid "Account & Subscription Info"
+msgstr "账号与订阅信息"
+
+msgctxt "#30124"
+msgid "View active plan, expiry, and remaining traffic"
+msgstr "查看当前套餐、到期时间与剩余流量"
+
+msgctxt "#30125"
+msgid "Sign Out"
+msgstr "退出登录"
+
+msgctxt "#30126"
+msgid "Revoke current session and clear local token"
+msgstr "注销当前会话并清除本地凭证"
+
+msgctxt "#30130"
+msgid "Sign In with Password"
+msgstr "使用账号密码登录"
+
+msgctxt "#30131"
+msgid "Enter 8-digit login code (keep leading zeros)"
+msgstr "输入 8 位登录码（保留前导零）"
+
+msgctxt "#30132"
+msgid "Signed in successfully"
+msgstr "登录成功"
+
+msgctxt "#30133"
+msgid "Signed out"
+msgstr "已退出登录"
+
+msgctxt "#30134"
+msgid "Connection OK"
+msgstr "连接正常"
+
+msgctxt "#30135"
+msgid "Not signed in"
+msgstr "尚未登录"
+
+msgctxt "#30136"
+msgid "User: %s"
+msgstr "用户: %s"
+
+msgctxt "#30137"
+msgid "Plan: %s"
+msgstr "套餐: %s"
+
+msgctxt "#30138"
+msgid "Expires: %s"
+msgstr "到期时间: %s"
+
+msgctxt "#30139"
+msgid "Traffic Used: %s / %s"
+msgstr "已用流量: %s / %s"
+
+msgctxt "#30140"
+msgid "Traffic Remaining: %s"
+msgstr "剩余流量: %s"
+
+msgctxt "#30141"
+msgid "Active Line: %s"
+msgstr "当前线路: %s"
+
+msgctxt "#30142"
+msgid "Confirm Sign Out"
+msgstr "确认退出登录"
+
+msgctxt "#30143"
+msgid "Sign out and clear saved session token?"
+msgstr "确定退出登录并清除本地会话凭证？"
+
+msgctxt "#30200"
+msgid "Network & Lines"
+msgstr "线路与测速"
+
+msgctxt "#30201"
+msgid "Delivery Line"
+msgstr "播放线路"
+
+msgctxt "#30202"
+msgid "Speed Test"
+msgstr "线路测速"
+
+msgctxt "#30210"
+msgid "Delivery Line ID"
+msgstr "播放线路 ID"
+
+msgctxt "#30211"
+msgid "Currently selected playback line ULID"
+msgstr "当前选定播放线路的 ULID"
+
+msgctxt "#30212"
+msgid "Delivery Line Name"
+msgstr "播放线路名称"
+
+msgctxt "#30213"
+msgid "Display name of the selected playback line"
+msgstr "当前选定播放线路的显示名称"
+
+msgctxt "#30214"
+msgid "Select Playback Line"
+msgstr "选择播放线路"
+
+msgctxt "#30215"
+msgid "Fetch available lines and choose one"
+msgstr "拉取可用播放线路并切换"
+
+msgctxt "#30216"
+msgid "Speed Test Payload Size"
+msgstr "测速下载包大小"
+
+msgctxt "#30217"
+msgid "Download size in MiB for the official speed test"
+msgstr "官方测速下载包大小（MiB）"
+
+msgctxt "#30218"
+msgid "Run Line Speed Test"
+msgstr "运行线路测速"
+
+msgctxt "#30219"
+msgid "Run the 5-step official speed test and pick the best line"
+msgstr "运行官方五步测速并择优线路"
+
+msgctxt "#30220"
+msgid "32 MiB"
+msgstr "32 MiB"
+
+msgctxt "#30221"
+msgid "64 MiB"
+msgstr "64 MiB"
+
+msgctxt "#30222"
+msgid "100 MiB"
+msgstr "100 MiB"
+
+msgctxt "#30230"
+msgid "Line switched to %s"
+msgstr "线路已切换至 %s"
+
+msgctxt "#30231"
+msgid "Running speed test..."
+msgstr "正在测速..."
+
+msgctxt "#30232"
+msgid "Step %d/5: %s"
+msgstr "第 %d/5 步: %s"
+
+msgctxt "#30233"
+msgid "Speed Test Complete"
+msgstr "测速完成"
+
+msgctxt "#30234"
+msgid "No playback lines available"
+msgstr "暂无可用播放线路"
+
+msgctxt "#30235"
+msgid "Auto-Select Fastest Line"
+msgstr "自动测速择优线路"
+
+msgctxt "#30300"
+msgid "Library & UI"
+msgstr "片库与交互"
+
+msgctxt "#30301"
+msgid "Browsing"
+msgstr "浏览设置"
+
+msgctxt "#30302"
+msgid "Estuary View Modes"
+msgstr "视图模式"
+
+msgctxt "#30310"
+msgid "Default Hall"
+msgstr "默认馆别"
+
+msgctxt "#30311"
+msgid "Choose whether to follow account preference or override hall"
+msgstr "选择跟随账号默认或手动指定馆别"
+
+msgctxt "#30312"
+msgid "Follow Account"
+msgstr "跟随账号"
+
+msgctxt "#30313"
+msgid "Items per Page"
+msgstr "每页条目数"
+
+msgctxt "#30314"
+msgid "Number of items fetched per page (10-100)"
+msgstr "游标分页每页拉取条数（10-100）"
+
+msgctxt "#30315"
+msgid "Default Sort By"
+msgstr "默认排序方式"
+
+msgctxt "#30316"
+msgid "Default server-side sort field"
+msgstr "默认服务端排序字段"
+
+msgctxt "#30317"
+msgid "Release Date"
+msgstr "发行日期"
+
+msgctxt "#30318"
+msgid "Title"
+msgstr "标题"
+
+msgctxt "#30319"
+msgid "Rating"
+msgstr "评分"
+
+msgctxt "#30320"
+msgid "Recently Updated"
+msgstr "最近更新"
+
+msgctxt "#30321"
+msgid "Popularity"
+msgstr "热门程度"
+
+msgctxt "#30322"
+msgid "Sort Descending"
+msgstr "降序排列"
+
+msgctxt "#30323"
+msgid "Reverse sort order (newest/highest first)"
+msgstr "开启则按降序排列（最新/最高在前）"
+
+msgctxt "#30324"
+msgid "List View Mode"
+msgstr "列表视图模式"
+
+msgctxt "#30325"
+msgid "Estuary view mode for media lists (0 = Kodi default)"
+msgstr "媒体列表的 Estuary 视图模式（0=不干预）"
+
+msgctxt "#30326"
+msgid "Home View Mode"
+msgstr "首页视图模式"
+
+msgctxt "#30327"
+msgid "Estuary view mode for home screen (0 = Kodi default)"
+msgstr "首页磁贴的 Estuary 视图模式（0=不干预）"
+
+msgctxt "#30329"
+msgid "IconWall (52)"
+msgstr "图标墙 (52)"
+
+msgctxt "#30330"
+msgid "InfoWall (54)"
+msgstr "信息墙 (54)"
+
+msgctxt "#30331"
+msgid "Poster (51)"
+msgstr "海报 (51)"
+
+msgctxt "#30332"
+msgid "List (50)"
+msgstr "列表 (50)"
+
+msgctxt "#30333"
+msgid "Wall (500)"
+msgstr "墙面 (500)"
+
+msgctxt "#30334"
+msgid "WideList (55)"
+msgstr "宽列表 (55)"
+
+msgctxt "#30335"
+msgid "Kodi Default (0)"
+msgstr "由 Kodi 管理 (0)"
+
+msgctxt "#30336"
+msgid "Active Hall Mode (internal)"
+msgstr "当前馆别（内部）"
+
+msgctxt "#30337"
+msgid "Stored hall mode identifier"
+msgstr "已保存的馆别标识"
+
+msgctxt "#30340"
+msgid "Smart View Memory"
+msgstr "智能视图记忆"
+
+msgctxt "#30341"
+msgid "Automatically remember and sync your preferred view mode per content type on any Kodi skin"
+msgstr "在任意 Kodi 皮肤下按内容类型自动记忆并同步你的视图偏好"
+
+msgctxt "#30342"
+msgid "Off (Kodi Native)"
+msgstr "关闭（由 Kodi 管理）"
+
+msgctxt "#30343"
+msgid "Auto Learn & Sync"
+msgstr "自动学习并同步"
+
+msgctxt "#30344"
+msgid "Lock Saved Views"
+msgstr "锁定已保存视图"
+
+msgctxt "#30345"
+msgid "View Saved Skin Views"
+msgstr "查看当前皮肤已保存视图"
+
+msgctxt "#30346"
+msgid "Show learned view modes for the active Kodi skin"
+msgstr "显示当前 Kodi 皮肤下各内容类型的视图记忆"
+
+msgctxt "#30347"
+msgid "Reset Saved Views"
+msgstr "重置已保存视图"
+
+msgctxt "#30348"
+msgid "Clear saved view preferences for the active skin or all skins"
+msgstr "清除当前皮肤或全部皮肤的视图记忆"
+
+msgctxt "#30349"
+msgid "No custom view modes saved yet for skin: %s"
+msgstr "当前皮肤 (%s) 尚未保存任何自定义视图"
+
+msgctxt "#30350"
+msgid "Saved view modes for skin: %s"
+msgstr "当前皮肤 (%s) 已保存的视图模式："
+
+msgctxt "#30351"
+msgid "Reset current skin only (%s)"
+msgstr "仅重置当前皮肤 (%s)"
+
+msgctxt "#30352"
+msgid "Reset all skins"
+msgstr "重置所有皮肤"
+
+msgctxt "#30353"
+msgid "Saved view preferences cleared"
+msgstr "已清除保存的视图偏好"
+
+msgctxt "#30354"
+msgid "Detail Page Mode"
+msgstr "详情页模式"
+
+msgctxt "#30355"
+msgid "Choose custom cinema detail page or classic Kodi folder navigation"
+msgstr "选择自定义影院详情页或传统 Kodi 文件夹浏览"
+
+msgctxt "#30356"
+msgid "Custom Detail Page (Default)"
+msgstr "自定义详情页（默认）"
+
+msgctxt "#30357"
+msgid "Classic Folder Mode"
+msgstr "传统文件夹模式"
+
+msgctxt "#30358"
+msgid "Reopen Detail Page After Playback"
+msgstr "播放结束后返回详情页"
+
+msgctxt "#30359"
+msgid "Automatically reopen the Movie/TV detail window when playback stops"
+msgstr "停止播放后自动重新打开电影/剧集详情窗口"
+
+msgctxt "#30400"
+msgid "Playback"
+msgstr "播放与多版本"
+
+msgctxt "#30401"
+msgid "Version Selection"
+msgstr "多版本选择"
+
+msgctxt "#30402"
+msgid "Subtitles & Sync"
+msgstr "字幕与进度同步"
+
+msgctxt "#30410"
+msgid "Ask Version Before Playing"
+msgstr "多版本时询问"
+
+msgctxt "#30411"
+msgid "Prompt to choose a video version when multiple exist"
+msgstr "存在多个视频版本时起播前弹窗选择"
+
+msgctxt "#30412"
+msgid "Auto-Select Strategy"
+msgstr "自动择优策略"
+
+msgctxt "#30413"
+msgid "How to pick a version when prompt is disabled"
+msgstr "关闭询问时的自动选版本策略"
+
+msgctxt "#30414"
+msgid "Highest Quality (4K First)"
+msgstr "最高画质（4K 优先）"
+
+msgctxt "#30415"
+msgid "Prefer 1080p"
+msgstr "优先 1080p"
+
+msgctxt "#30416"
+msgid "Smallest File Size"
+msgstr "省流优先（最小体积）"
+
+msgctxt "#30417"
+msgid "Prefer SDR Fallback"
+msgstr "优先 SDR 版本"
+
+msgctxt "#30418"
+msgid "Prefer SDR over Dolby Vision / HDR in auto mode"
+msgstr "自动模式下优先选择 SDR 版本（兼容旧电视）"
+
+msgctxt "#30419"
+msgid "Auto-Load External Subtitles"
+msgstr "自动挂载外挂字幕"
+
+msgctxt "#30420"
+msgid "Automatically attach external subtitles from assets"
+msgstr "自动挂载资产接口返回的外挂字幕"
+
+msgctxt "#30421"
+msgid "Preferred Subtitle Language"
+msgstr "首选字幕语言"
+
+msgctxt "#30422"
+msgid "Preferred language for sorting and danmu merge"
+msgstr "外挂字幕排序与弹幕合并时的首选语言"
+
+msgctxt "#30423"
+msgid "Simplified Chinese"
+msgstr "简体中文"
+
+msgctxt "#30424"
+msgid "Traditional Chinese"
+msgstr "繁体中文"
+
+msgctxt "#30425"
+msgid "English"
+msgstr "英文"
+
+msgctxt "#30426"
+msgid "Server Default"
+msgstr "服务端默认"
+
+msgctxt "#30427"
+msgid "Sync Playback Progress"
+msgstr "同步播放进度"
+
+msgctxt "#30428"
+msgid "Report progress, stopped, and finished events to server"
+msgstr "后台上报播放进度、停止与完播状态"
+
+msgctxt "#30429"
+msgid "Progress Report Interval (sec)"
+msgstr "进度上报间隔（秒）"
+
+msgctxt "#30430"
+msgid "Seconds between periodic progress reports (10-60)"
+msgstr "播放中定期上报进度的间隔秒数（10-60）"
+
+msgctxt "#30440"
+msgid "Select Video Version"
+msgstr "选择视频版本"
+
+msgctxt "#30441"
+msgid "No playable video versions available"
+msgstr "暂无可播放的视频版本"
+
+msgctxt "#30442"
+msgid "Play with Version Picker"
+msgstr "选择版本播放"
+
+msgctxt "#30500"
+msgid "Danmu"
+msgstr "弹幕设置"
+
+msgctxt "#30501"
+msgid "Danmu General"
+msgstr "弹幕开关"
+
+msgctxt "#30502"
+msgid "Danmu Appearance"
+msgstr "弹幕样式与过滤"
+
+msgctxt "#30510"
+msgid "Enable Danmu"
+msgstr "启用弹幕"
+
+msgctxt "#30511"
+msgid "Fetch and render native danmu as ASS subtitles"
+msgstr "拉取原生弹幕并渲染为 ASS 字幕"
+
+msgctxt "#30512"
+msgid "Auto-Match on Play"
+msgstr "起播自动匹配弹幕"
+
+msgctxt "#30513"
+msgid "Automatically match danmu when starting playback"
+msgstr "起播时自动匹配并挂载弹幕"
+
+msgctxt "#30514"
+msgid "Merge with External Subtitle"
+msgstr "与外挂字幕同屏合并"
+
+msgctxt "#30515"
+msgid "Combine preferred text subtitle and danmu into one ASS track"
+msgstr "将首选外挂文本字幕与弹幕合并为单条 ASS 同屏显示"
+
+msgctxt "#30516"
+msgid "Font Size (1080p base)"
+msgstr "弹幕字号（1080p 基准）"
+
+msgctxt "#30517"
+msgid "Danmu font size on 1920x1080 canvas"
+msgstr "1920x1080 虚拟画布上的弹幕字号"
+
+msgctxt "#30518"
+msgid "Opacity (%)"
+msgstr "不透明度 (%)"
+
+msgctxt "#30519"
+msgid "Danmu opacity percentage (20-100)"
+msgstr "弹幕不透明度百分比（20-100）"
+
+msgctxt "#30520"
+msgid "Screen Area (%)"
+msgstr "弹幕显示区域 (%)"
+
+msgctxt "#30521"
+msgid "Top screen percentage used by scrolling danmu"
+msgstr "滚动弹幕占屏幕顶部的区域百分比"
+
+msgctxt "#30522"
+msgid "25%"
+msgstr "25%"
+
+msgctxt "#30523"
+msgid "50%"
+msgstr "50%"
+
+msgctxt "#30524"
+msgid "75%"
+msgstr "75%"
+
+msgctxt "#30525"
+msgid "100%"
+msgstr "100%"
+
+msgctxt "#30526"
+msgid "Scroll Duration (sec)"
+msgstr "滚动时长（秒）"
+
+msgctxt "#30527"
+msgid "Seconds for a scrolling danmu to cross screen (smaller = faster)"
+msgstr "滚动弹幕穿越屏幕的总时长（越小越快）"
+
+msgctxt "#30528"
+msgid "Max Density"
+msgstr "弹幕密度上限"
+
+msgctxt "#30529"
+msgid "Limit maximum danmu per second during bursts"
+msgstr "高能段每秒弹幕数量上限"
+
+msgctxt "#30530"
+msgid "Low (3/s)"
+msgstr "低（3条/秒）"
+
+msgctxt "#30531"
+msgid "Medium (6/s)"
+msgstr "中（6条/秒）"
+
+msgctxt "#30532"
+msgid "High (12/s)"
+msgstr "高（12条/秒）"
+
+msgctxt "#30533"
+msgid "Unlimited"
+msgstr "不限制"
+
+msgctxt "#30534"
+msgid "Block Top Danmu"
+msgstr "屏蔽顶部弹幕"
+
+msgctxt "#30535"
+msgid "Hide fixed top-center danmu"
+msgstr "隐藏顶部固定弹幕"
+
+msgctxt "#30536"
+msgid "Block Bottom Danmu"
+msgstr "屏蔽底部弹幕"
+
+msgctxt "#30537"
+msgid "Hide fixed bottom-center danmu"
+msgstr "隐藏底部固定弹幕"
+
+msgctxt "#30538"
+msgid "Bottom Safe Margin (px)"
+msgstr "底部安全边距（像素）"
+
+msgctxt "#30539"
+msgid "Keep bottom danmu above language subtitles"
+msgstr "底部固定弹幕避让语言字幕的安全距离"
+
+msgctxt "#30540"
+msgid "Rematch Danmu"
+msgstr "重选弹幕"
+
+msgctxt "#30541"
+msgid "Toggle Item Danmu"
+msgstr "关闭或恢复本片弹幕"
+
+msgctxt "#30600"
+msgid "Advanced"
+msgstr "高级选项"
+
+msgctxt "#30601"
+msgid "Network & Cache"
+msgstr "网络与缓存"
+
+msgctxt "#30610"
+msgid "Request Timeout (sec)"
+msgstr "HTTP 超时（秒）"
+
+msgctxt "#30611"
+msgid "Timeout for API requests in seconds"
+msgstr "API 请求超时时间（秒）"
+
+msgctxt "#30612"
+msgid "Verify SSL Certificates"
+msgstr "验证 HTTPS 证书"
+
+msgctxt "#30613"
+msgid "Disable only when testing self-signed certificates"
+msgstr "仅在调试自签证书时关闭"
+
+msgctxt "#30614"
+msgid "Cache TTL (min)"
+msgstr "缓存时间（分钟）"
+
+msgctxt "#30615"
+msgid "Local metadata cache lifetime in minutes (0 = off)"
+msgstr "本地元数据缓存时间（分钟，0=关闭）"
+
+msgctxt "#30616"
+msgid "Debug Logging"
+msgstr "调试日志"
+
+msgctxt "#30617"
+msgid "Write redacted diagnostic logs to kodi.log"
+msgstr "向 kodi.log 输出脱敏调试日志"
+
+msgctxt "#30618"
+msgid "Clear Local Cache"
+msgstr "清除本地缓存"
+
+msgctxt "#30619"
+msgid "Remove cached metadata, cursors, and temporary subtitles/danmu"
+msgstr "清空元数据、游标及临时字幕/弹幕缓存"
+
+msgctxt "#30620"
+msgid "Local cache cleared"
+msgstr "本地缓存已清除"
+
+msgctxt "#30701"
+msgid "Add to Favourites"
+msgstr "加入收藏"
+
+msgctxt "#30702"
+msgid "Remove from Favourites"
+msgstr "取消收藏"
+
+msgctxt "#30703"
+msgid "Mark as Watched"
+msgstr "标记已看"
+
+msgctxt "#30704"
+msgid "Mark as Unwatched"
+msgstr "标记未看"
+
+msgctxt "#30705"
+msgid "Cast & Crew"
+msgstr "查看演职员"
+
+msgctxt "#30706"
+msgid "Refresh"
+msgstr "刷新列表"
+
+msgctxt "#30707"
+msgid "Delete History Entry"
+msgstr "删除此条历史"
+
+msgctxt "#30708"
+msgid "Added to favourites"
+msgstr "已加入收藏"
+
+msgctxt "#30709"
+msgid "Removed from favourites"
+msgstr "已取消收藏"
+
+msgctxt "#30710"
+msgid "Marked as watched"
+msgstr "已标记为已看"
+
+msgctxt "#30711"
+msgid "Marked as unwatched"
+msgstr "已标记为未看"
+
+msgctxt "#30712"
+msgid "Nothing to show"
+msgstr "暂无内容"
+
+msgctxt "#30713"
+msgid "Open Addon Settings"
+msgstr "打开插件设置"
+
+msgctxt "#30801"
+msgid "Please configure the API address and sign in first"
+msgstr "请先在插件设置中配置地址并登录"
+
+msgctxt "#30802"
+msgid "Session expired, please sign in again"
+msgstr "登录已过期，请重新登录"
+
+msgctxt "#30803"
+msgid "Subscription inactive, insufficient permission, or quota exhausted"
+msgstr "当前账号订阅无效、权限不足或流量已用尽"
+
+msgctxt "#30804"
+msgid "Resource not found or line unavailable, refreshing lines"
+msgstr "目标资源不存在或所选线路已失效，正在刷新线路"
+
+msgctxt "#30805"
+msgid "Device limit reached; remove a device on the web dashboard and retry"
+msgstr "登录设备数已达上限，请在网页后台清理设备后重试"
+
+msgctxt "#30806"
+msgid "Too many requests, please try again later"
+msgstr "请求过于频繁，请稍后重试"
+
+msgctxt "#30807"
+msgid "Danmu rate-limited; skipped danmu for this playback"
+msgstr "弹幕请求过于频繁，已跳过本次弹幕加载"
+
+msgctxt "#30808"
+msgid "Server temporarily unavailable (HTTP %d), please try again later"
+msgstr "服务器暂时不可用（HTTP %d），请稍后重试"
+
+msgctxt "#30809"
+msgid "Network timeout or connection failed: %s"
+msgstr "网络连接超时或失败：%s"
+
+msgctxt "#30810"
+msgid "SSL certificate verification failed; check system clock or network"
+msgstr "SSL 证书验证失败，请检查系统时间或网络环境"
+
+msgctxt "#30811"
+msgid "Login code invalid or expired (8 digits, keep leading zeros)"
+msgstr "登录码无效或已过期（需 8 位数字并保留前导零）"
+
+msgctxt "#30812"
+msgid "No matching danmu found; use the context menu to select manually"
+msgstr "未找到匹配的弹幕，可在右键菜单手动重选"
+
+msgctxt "#30813"
+msgid "Speed test finished, but reporting to server failed"
+msgstr "测速结果已显示，但上报服务器失败"
+
+msgctxt "#30814"
+msgid "Operation failed: %s"
+msgstr "操作失败：%s"
+
+msgctxt "#30901"
+msgid "Play"
+msgstr "立即播放"
+
+msgctxt "#30902"
+msgid "Resume"
+msgstr "继续观看"
+
+msgctxt "#30903"
+msgid "Switch Version"
+msgstr "切换版本"
+
+msgctxt "#30904"
+msgid "Similar"
+msgstr "相关推荐"
+
+msgctxt "#30905"
+msgid "Cast & Crew"
+msgstr "演职员表"
+
+msgctxt "#30906"
+msgid "Seasons"
+msgstr "季数"
+
+msgctxt "#30907"
+msgid "Episodes"
+msgstr "剧集列表"
+
+msgctxt "#30908"
+msgid "Favourite"
+msgstr "收藏"
+
+msgctxt "#30909"
+msgid "Favourited ★"
+msgstr "已收藏 ★"
+
+msgctxt "#30910"
+msgid "Mark Watched"
+msgstr "标记已看"
+
+msgctxt "#30911"
+msgid "Watched ✓"
+msgstr "已观看 ✓"
+
+msgctxt "#30912"
+msgid "No overview available."
+msgstr "暂无简介。"
+
+msgctxt "#30913"
+msgid "No playable versions available"
+msgstr "暂无可选视频版本"
+
+msgctxt "#30914"
+msgid "Loading..."
+msgstr "正在加载..."
+
+msgctxt "#30915"
+msgid "Select Video Version"
+msgstr "选择视频版本"

@@ -1,0 +1,1164 @@
+# Kodi Media Center language file
+# Addon Name: UHDNow
+# Addon id: plugin.video.uhdnow
+# Addon Provider: uhd-kodi
+msgid ""
+msgstr ""
+"Project-Id-Version: plugin.video.uhdnow\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#30001"
+msgid "Normal Hall"
+msgstr ""
+
+msgctxt "#30002"
+msgid "Anime Hall"
+msgstr ""
+
+msgctxt "#30003"
+msgid "Switch Hall"
+msgstr ""
+
+msgctxt "#30004"
+msgid "Continue Watching & Next Up"
+msgstr ""
+
+msgctxt "#30005"
+msgid "Hot & Trending"
+msgstr ""
+
+msgctxt "#30006"
+msgid "Airing Calendar"
+msgstr ""
+
+msgctxt "#30007"
+msgid "Movies"
+msgstr ""
+
+msgctxt "#30008"
+msgid "TV Shows"
+msgstr ""
+
+msgctxt "#30009"
+msgid "Browse by Genre"
+msgstr ""
+
+msgctxt "#30010"
+msgid "Search"
+msgstr ""
+
+msgctxt "#30011"
+msgid "My Favourites"
+msgstr ""
+
+msgctxt "#30012"
+msgid "Account, Plan & Lines"
+msgstr ""
+
+msgctxt "#30013"
+msgid "Settings"
+msgstr ""
+
+msgctxt "#30014"
+msgid "Next Page (%d)"
+msgstr ""
+
+msgctxt "#30015"
+msgid "Manage Library Collections"
+msgstr ""
+
+msgctxt "#30016"
+msgid "No visible collections in this hall"
+msgstr ""
+
+msgctxt "#30017"
+msgid "[%s] Switch to %s"
+msgstr ""
+
+msgctxt "#30018"
+msgid "Switch for this session only"
+msgstr ""
+
+msgctxt "#30019"
+msgid "Switch and set as account default"
+msgstr ""
+
+msgctxt "#30020"
+msgid "Hall switched to %s"
+msgstr ""
+
+msgctxt "#30021"
+msgid "All"
+msgstr ""
+
+msgctxt "#30022"
+msgid "Filter: %s"
+msgstr ""
+
+msgctxt "#30023"
+msgid "Sort: %s %s"
+msgstr ""
+
+msgctxt "#30024"
+msgid "Continue Watching"
+msgstr ""
+
+msgctxt "#30025"
+msgid "Next Up"
+msgstr ""
+
+msgctxt "#30026"
+msgid "[Next Up] %s"
+msgstr ""
+
+msgctxt "#30027"
+msgid "Today"
+msgstr ""
+
+msgctxt "#30028"
+msgid "[Estimated] %s"
+msgstr ""
+
+msgctxt "#30029"
+msgid "Airs: %s"
+msgstr ""
+
+msgctxt "#30030"
+msgid "Monday"
+msgstr ""
+
+msgctxt "#30031"
+msgid "Tuesday"
+msgstr ""
+
+msgctxt "#30032"
+msgid "Wednesday"
+msgstr ""
+
+msgctxt "#30033"
+msgid "Thursday"
+msgstr ""
+
+msgctxt "#30034"
+msgid "Friday"
+msgstr ""
+
+msgctxt "#30035"
+msgid "Saturday"
+msgstr ""
+
+msgctxt "#30036"
+msgid "Sunday"
+msgstr ""
+
+msgctxt "#30037"
+msgid "Specials"
+msgstr ""
+
+msgctxt "#30038"
+msgid "Season %d"
+msgstr ""
+
+msgctxt "#30039"
+msgid "Episode %d"
+msgstr ""
+
+msgctxt "#30040"
+msgid "New Keyword Search"
+msgstr ""
+
+msgctxt "#30041"
+msgid "Search by TMDB ID"
+msgstr ""
+
+msgctxt "#30042"
+msgid "Clear Search History"
+msgstr ""
+
+msgctxt "#30043"
+msgid "Enter title or keyword"
+msgstr ""
+
+msgctxt "#30044"
+msgid "Enter numeric TMDB ID"
+msgstr ""
+
+msgctxt "#30045"
+msgid "Invalid TMDB ID"
+msgstr ""
+
+msgctxt "#30046"
+msgid "Results truncated; refine query or filter by type"
+msgstr ""
+
+msgctxt "#30047"
+msgid "No results for \"%s\""
+msgstr ""
+
+msgctxt "#30048"
+msgid "Favourite Movies"
+msgstr ""
+
+msgctxt "#30049"
+msgid "Favourite TV Shows"
+msgstr ""
+
+msgctxt "#30050"
+msgid "Favourite People"
+msgstr ""
+
+msgctxt "#30051"
+msgid "Director"
+msgstr ""
+
+msgctxt "#30052"
+msgid "Actor"
+msgstr ""
+
+msgctxt "#30053"
+msgid "All Cast & Crew"
+msgstr ""
+
+msgctxt "#30054"
+msgid "Directors Only"
+msgstr ""
+
+msgctxt "#30055"
+msgid "Actors Only"
+msgstr ""
+
+msgctxt "#30056"
+msgid "as %s"
+msgstr ""
+
+msgctxt "#30057"
+msgid "Favourite Person"
+msgstr ""
+
+msgctxt "#30058"
+msgid "Unfavourite Person"
+msgstr ""
+
+msgctxt "#30059"
+msgid "Pagination expired; returning to page 1"
+msgstr ""
+
+msgctxt "#30060"
+msgid "Continue Scanning"
+msgstr ""
+
+msgctxt "#30061"
+msgid "Multi-version (%d)"
+msgstr ""
+
+msgctxt "#30062"
+msgid "Resume %s (%d%%)"
+msgstr ""
+
+msgctxt "#30063"
+msgid "Play Next %s"
+msgstr ""
+
+msgctxt "#30064"
+msgid "Ascending"
+msgstr ""
+
+msgctxt "#30065"
+msgid "Descending"
+msgstr ""
+
+msgctxt "#30066"
+msgid "Choose Sort & Filter"
+msgstr ""
+
+msgctxt "#30100"
+msgid "Account"
+msgstr ""
+
+msgctxt "#30101"
+msgid "Authentication & Server"
+msgstr ""
+
+msgctxt "#30102"
+msgid "Account Actions"
+msgstr ""
+
+msgctxt "#30110"
+msgid "API Base URL"
+msgstr ""
+
+msgctxt "#30111"
+msgid "Initial UHD Stream API address (e.g. https://example.com)"
+msgstr ""
+
+msgctxt "#30112"
+msgid "Access Domain (auto)"
+msgstr ""
+
+msgctxt "#30113"
+msgid "Active access domain selected from the line list"
+msgstr ""
+
+msgctxt "#30115"
+msgid "Sign In with 8-Digit Code"
+msgstr ""
+
+msgctxt "#30116"
+msgid "Generate an 8-digit code in the web user center and enter it here"
+msgstr ""
+
+msgctxt "#30117"
+msgid "Username"
+msgstr ""
+
+msgctxt "#30118"
+msgid "Media client username for password login"
+msgstr ""
+
+msgctxt "#30119"
+msgid "Password"
+msgstr ""
+
+msgctxt "#30120"
+msgid "Media client password"
+msgstr ""
+
+msgctxt "#30121"
+msgid "Test Connection"
+msgstr ""
+
+msgctxt "#30122"
+msgid "Verify token, subscription, and active line"
+msgstr ""
+
+msgctxt "#30123"
+msgid "Account & Subscription Info"
+msgstr ""
+
+msgctxt "#30124"
+msgid "View active plan, expiry, and remaining traffic"
+msgstr ""
+
+msgctxt "#30125"
+msgid "Sign Out"
+msgstr ""
+
+msgctxt "#30126"
+msgid "Revoke current session and clear local token"
+msgstr ""
+
+msgctxt "#30130"
+msgid "Sign In with Password"
+msgstr ""
+
+msgctxt "#30131"
+msgid "Enter 8-digit login code (keep leading zeros)"
+msgstr ""
+
+msgctxt "#30132"
+msgid "Signed in successfully"
+msgstr ""
+
+msgctxt "#30133"
+msgid "Signed out"
+msgstr ""
+
+msgctxt "#30134"
+msgid "Connection OK"
+msgstr ""
+
+msgctxt "#30135"
+msgid "Not signed in"
+msgstr ""
+
+msgctxt "#30136"
+msgid "User: %s"
+msgstr ""
+
+msgctxt "#30137"
+msgid "Plan: %s"
+msgstr ""
+
+msgctxt "#30138"
+msgid "Expires: %s"
+msgstr ""
+
+msgctxt "#30139"
+msgid "Traffic Used: %s / %s"
+msgstr ""
+
+msgctxt "#30140"
+msgid "Traffic Remaining: %s"
+msgstr ""
+
+msgctxt "#30141"
+msgid "Active Line: %s"
+msgstr ""
+
+msgctxt "#30142"
+msgid "Confirm Sign Out"
+msgstr ""
+
+msgctxt "#30143"
+msgid "Sign out and clear saved session token?"
+msgstr ""
+
+msgctxt "#30200"
+msgid "Network & Lines"
+msgstr ""
+
+msgctxt "#30201"
+msgid "Delivery Line"
+msgstr ""
+
+msgctxt "#30202"
+msgid "Speed Test"
+msgstr ""
+
+msgctxt "#30210"
+msgid "Delivery Line ID"
+msgstr ""
+
+msgctxt "#30211"
+msgid "Currently selected playback line ULID"
+msgstr ""
+
+msgctxt "#30212"
+msgid "Delivery Line Name"
+msgstr ""
+
+msgctxt "#30213"
+msgid "Display name of the selected playback line"
+msgstr ""
+
+msgctxt "#30214"
+msgid "Select Playback Line"
+msgstr ""
+
+msgctxt "#30215"
+msgid "Fetch available lines and choose one"
+msgstr ""
+
+msgctxt "#30216"
+msgid "Speed Test Payload Size"
+msgstr ""
+
+msgctxt "#30217"
+msgid "Download size in MiB for the official speed test"
+msgstr ""
+
+msgctxt "#30218"
+msgid "Run Line Speed Test"
+msgstr ""
+
+msgctxt "#30219"
+msgid "Run the 5-step official speed test and pick the best line"
+msgstr ""
+
+msgctxt "#30220"
+msgid "32 MiB"
+msgstr ""
+
+msgctxt "#30221"
+msgid "64 MiB"
+msgstr ""
+
+msgctxt "#30222"
+msgid "100 MiB"
+msgstr ""
+
+msgctxt "#30230"
+msgid "Line switched to %s"
+msgstr ""
+
+msgctxt "#30231"
+msgid "Running speed test..."
+msgstr ""
+
+msgctxt "#30232"
+msgid "Step %d/5: %s"
+msgstr ""
+
+msgctxt "#30233"
+msgid "Speed Test Complete"
+msgstr ""
+
+msgctxt "#30234"
+msgid "No playback lines available"
+msgstr ""
+
+msgctxt "#30235"
+msgid "Auto-Select Fastest Line"
+msgstr ""
+
+msgctxt "#30300"
+msgid "Library & UI"
+msgstr ""
+
+msgctxt "#30301"
+msgid "Browsing"
+msgstr ""
+
+msgctxt "#30302"
+msgid "Estuary View Modes"
+msgstr ""
+
+msgctxt "#30310"
+msgid "Default Hall"
+msgstr ""
+
+msgctxt "#30311"
+msgid "Choose whether to follow account preference or override hall"
+msgstr ""
+
+msgctxt "#30312"
+msgid "Follow Account"
+msgstr ""
+
+msgctxt "#30313"
+msgid "Items per Page"
+msgstr ""
+
+msgctxt "#30314"
+msgid "Number of items fetched per page (10-100)"
+msgstr ""
+
+msgctxt "#30315"
+msgid "Default Sort By"
+msgstr ""
+
+msgctxt "#30316"
+msgid "Default server-side sort field"
+msgstr ""
+
+msgctxt "#30317"
+msgid "Release Date"
+msgstr ""
+
+msgctxt "#30318"
+msgid "Title"
+msgstr ""
+
+msgctxt "#30319"
+msgid "Rating"
+msgstr ""
+
+msgctxt "#30320"
+msgid "Recently Updated"
+msgstr ""
+
+msgctxt "#30321"
+msgid "Popularity"
+msgstr ""
+
+msgctxt "#30322"
+msgid "Sort Descending"
+msgstr ""
+
+msgctxt "#30323"
+msgid "Reverse sort order (newest/highest first)"
+msgstr ""
+
+msgctxt "#30324"
+msgid "List View Mode"
+msgstr ""
+
+msgctxt "#30325"
+msgid "Estuary view mode for media lists (0 = Kodi default)"
+msgstr ""
+
+msgctxt "#30326"
+msgid "Home View Mode"
+msgstr ""
+
+msgctxt "#30327"
+msgid "Estuary view mode for home screen (0 = Kodi default)"
+msgstr ""
+
+msgctxt "#30329"
+msgid "IconWall (52)"
+msgstr ""
+
+msgctxt "#30330"
+msgid "InfoWall (54)"
+msgstr ""
+
+msgctxt "#30331"
+msgid "Poster (51)"
+msgstr ""
+
+msgctxt "#30332"
+msgid "List (50)"
+msgstr ""
+
+msgctxt "#30333"
+msgid "Wall (500)"
+msgstr ""
+
+msgctxt "#30334"
+msgid "WideList (55)"
+msgstr ""
+
+msgctxt "#30335"
+msgid "Kodi Default (0)"
+msgstr ""
+
+msgctxt "#30336"
+msgid "Active Hall Mode (internal)"
+msgstr ""
+
+msgctxt "#30337"
+msgid "Stored hall mode identifier"
+msgstr ""
+
+msgctxt "#30340"
+msgid "Smart View Memory"
+msgstr ""
+
+msgctxt "#30341"
+msgid "Automatically remember and sync your preferred view mode per content type on any Kodi skin"
+msgstr ""
+
+msgctxt "#30342"
+msgid "Off (Kodi Native)"
+msgstr ""
+
+msgctxt "#30343"
+msgid "Auto Learn & Sync"
+msgstr ""
+
+msgctxt "#30344"
+msgid "Lock Saved Views"
+msgstr ""
+
+msgctxt "#30345"
+msgid "View Saved Skin Views"
+msgstr ""
+
+msgctxt "#30346"
+msgid "Show learned view modes for the active Kodi skin"
+msgstr ""
+
+msgctxt "#30347"
+msgid "Reset Saved Views"
+msgstr ""
+
+msgctxt "#30348"
+msgid "Clear saved view preferences for the active skin or all skins"
+msgstr ""
+
+msgctxt "#30349"
+msgid "No custom view modes saved yet for skin: %s"
+msgstr ""
+
+msgctxt "#30350"
+msgid "Saved view modes for skin: %s"
+msgstr ""
+
+msgctxt "#30351"
+msgid "Reset current skin only (%s)"
+msgstr ""
+
+msgctxt "#30352"
+msgid "Reset all skins"
+msgstr ""
+
+msgctxt "#30353"
+msgid "Saved view preferences cleared"
+msgstr ""
+
+msgctxt "#30354"
+msgid "Detail Page Mode"
+msgstr ""
+
+msgctxt "#30355"
+msgid "Choose custom cinema detail page or classic Kodi folder navigation"
+msgstr ""
+
+msgctxt "#30356"
+msgid "Custom Detail Page (Default)"
+msgstr ""
+
+msgctxt "#30357"
+msgid "Classic Folder Mode"
+msgstr ""
+
+msgctxt "#30358"
+msgid "Reopen Detail Page After Playback"
+msgstr ""
+
+msgctxt "#30359"
+msgid "Automatically reopen the Movie/TV detail window when playback stops"
+msgstr ""
+
+msgctxt "#30400"
+msgid "Playback"
+msgstr ""
+
+msgctxt "#30401"
+msgid "Version Selection"
+msgstr ""
+
+msgctxt "#30402"
+msgid "Subtitles & Sync"
+msgstr ""
+
+msgctxt "#30410"
+msgid "Ask Version Before Playing"
+msgstr ""
+
+msgctxt "#30411"
+msgid "Prompt to choose a video version when multiple exist"
+msgstr ""
+
+msgctxt "#30412"
+msgid "Auto-Select Strategy"
+msgstr ""
+
+msgctxt "#30413"
+msgid "How to pick a version when prompt is disabled"
+msgstr ""
+
+msgctxt "#30414"
+msgid "Highest Quality (4K First)"
+msgstr ""
+
+msgctxt "#30415"
+msgid "Prefer 1080p"
+msgstr ""
+
+msgctxt "#30416"
+msgid "Smallest File Size"
+msgstr ""
+
+msgctxt "#30417"
+msgid "Prefer SDR Fallback"
+msgstr ""
+
+msgctxt "#30418"
+msgid "Prefer SDR over Dolby Vision / HDR in auto mode"
+msgstr ""
+
+msgctxt "#30419"
+msgid "Auto-Load External Subtitles"
+msgstr ""
+
+msgctxt "#30420"
+msgid "Automatically attach external subtitles from assets"
+msgstr ""
+
+msgctxt "#30421"
+msgid "Preferred Subtitle Language"
+msgstr ""
+
+msgctxt "#30422"
+msgid "Preferred language for sorting and danmu merge"
+msgstr ""
+
+msgctxt "#30423"
+msgid "Simplified Chinese"
+msgstr ""
+
+msgctxt "#30424"
+msgid "Traditional Chinese"
+msgstr ""
+
+msgctxt "#30425"
+msgid "English"
+msgstr ""
+
+msgctxt "#30426"
+msgid "Server Default"
+msgstr ""
+
+msgctxt "#30427"
+msgid "Sync Playback Progress"
+msgstr ""
+
+msgctxt "#30428"
+msgid "Report progress, stopped, and finished events to server"
+msgstr ""
+
+msgctxt "#30429"
+msgid "Progress Report Interval (sec)"
+msgstr ""
+
+msgctxt "#30430"
+msgid "Seconds between periodic progress reports (10-60)"
+msgstr ""
+
+msgctxt "#30440"
+msgid "Select Video Version"
+msgstr ""
+
+msgctxt "#30441"
+msgid "No playable video versions available"
+msgstr ""
+
+msgctxt "#30442"
+msgid "Play with Version Picker"
+msgstr ""
+
+msgctxt "#30500"
+msgid "Danmu"
+msgstr ""
+
+msgctxt "#30501"
+msgid "Danmu General"
+msgstr ""
+
+msgctxt "#30502"
+msgid "Danmu Appearance"
+msgstr ""
+
+msgctxt "#30510"
+msgid "Enable Danmu"
+msgstr ""
+
+msgctxt "#30511"
+msgid "Fetch and render native danmu as ASS subtitles"
+msgstr ""
+
+msgctxt "#30512"
+msgid "Auto-Match on Play"
+msgstr ""
+
+msgctxt "#30513"
+msgid "Automatically match danmu when starting playback"
+msgstr ""
+
+msgctxt "#30514"
+msgid "Merge with External Subtitle"
+msgstr ""
+
+msgctxt "#30515"
+msgid "Combine preferred text subtitle and danmu into one ASS track"
+msgstr ""
+
+msgctxt "#30516"
+msgid "Font Size (1080p base)"
+msgstr ""
+
+msgctxt "#30517"
+msgid "Danmu font size on 1920x1080 canvas"
+msgstr ""
+
+msgctxt "#30518"
+msgid "Opacity (%)"
+msgstr ""
+
+msgctxt "#30519"
+msgid "Danmu opacity percentage (20-100)"
+msgstr ""
+
+msgctxt "#30520"
+msgid "Screen Area (%)"
+msgstr ""
+
+msgctxt "#30521"
+msgid "Top screen percentage used by scrolling danmu"
+msgstr ""
+
+msgctxt "#30522"
+msgid "25%"
+msgstr ""
+
+msgctxt "#30523"
+msgid "50%"
+msgstr ""
+
+msgctxt "#30524"
+msgid "75%"
+msgstr ""
+
+msgctxt "#30525"
+msgid "100%"
+msgstr ""
+
+msgctxt "#30526"
+msgid "Scroll Duration (sec)"
+msgstr ""
+
+msgctxt "#30527"
+msgid "Seconds for a scrolling danmu to cross screen (smaller = faster)"
+msgstr ""
+
+msgctxt "#30528"
+msgid "Max Density"
+msgstr ""
+
+msgctxt "#30529"
+msgid "Limit maximum danmu per second during bursts"
+msgstr ""
+
+msgctxt "#30530"
+msgid "Low (3/s)"
+msgstr ""
+
+msgctxt "#30531"
+msgid "Medium (6/s)"
+msgstr ""
+
+msgctxt "#30532"
+msgid "High (12/s)"
+msgstr ""
+
+msgctxt "#30533"
+msgid "Unlimited"
+msgstr ""
+
+msgctxt "#30534"
+msgid "Block Top Danmu"
+msgstr ""
+
+msgctxt "#30535"
+msgid "Hide fixed top-center danmu"
+msgstr ""
+
+msgctxt "#30536"
+msgid "Block Bottom Danmu"
+msgstr ""
+
+msgctxt "#30537"
+msgid "Hide fixed bottom-center danmu"
+msgstr ""
+
+msgctxt "#30538"
+msgid "Bottom Safe Margin (px)"
+msgstr ""
+
+msgctxt "#30539"
+msgid "Keep bottom danmu above language subtitles"
+msgstr ""
+
+msgctxt "#30540"
+msgid "Rematch Danmu"
+msgstr ""
+
+msgctxt "#30541"
+msgid "Toggle Item Danmu"
+msgstr ""
+
+msgctxt "#30600"
+msgid "Advanced"
+msgstr ""
+
+msgctxt "#30601"
+msgid "Network & Cache"
+msgstr ""
+
+msgctxt "#30610"
+msgid "Request Timeout (sec)"
+msgstr ""
+
+msgctxt "#30611"
+msgid "Timeout for API requests in seconds"
+msgstr ""
+
+msgctxt "#30612"
+msgid "Verify SSL Certificates"
+msgstr ""
+
+msgctxt "#30613"
+msgid "Disable only when testing self-signed certificates"
+msgstr ""
+
+msgctxt "#30614"
+msgid "Cache TTL (min)"
+msgstr ""
+
+msgctxt "#30615"
+msgid "Local metadata cache lifetime in minutes (0 = off)"
+msgstr ""
+
+msgctxt "#30616"
+msgid "Debug Logging"
+msgstr ""
+
+msgctxt "#30617"
+msgid "Write redacted diagnostic logs to kodi.log"
+msgstr ""
+
+msgctxt "#30618"
+msgid "Clear Local Cache"
+msgstr ""
+
+msgctxt "#30619"
+msgid "Remove cached metadata, cursors, and temporary subtitles/danmu"
+msgstr ""
+
+msgctxt "#30620"
+msgid "Local cache cleared"
+msgstr ""
+
+msgctxt "#30701"
+msgid "Add to Favourites"
+msgstr ""
+
+msgctxt "#30702"
+msgid "Remove from Favourites"
+msgstr ""
+
+msgctxt "#30703"
+msgid "Mark as Watched"
+msgstr ""
+
+msgctxt "#30704"
+msgid "Mark as Unwatched"
+msgstr ""
+
+msgctxt "#30705"
+msgid "Cast & Crew"
+msgstr ""
+
+msgctxt "#30706"
+msgid "Refresh"
+msgstr ""
+
+msgctxt "#30707"
+msgid "Delete History Entry"
+msgstr ""
+
+msgctxt "#30708"
+msgid "Added to favourites"
+msgstr ""
+
+msgctxt "#30709"
+msgid "Removed from favourites"
+msgstr ""
+
+msgctxt "#30710"
+msgid "Marked as watched"
+msgstr ""
+
+msgctxt "#30711"
+msgid "Marked as unwatched"
+msgstr ""
+
+msgctxt "#30712"
+msgid "Nothing to show"
+msgstr ""
+
+msgctxt "#30713"
+msgid "Open Addon Settings"
+msgstr ""
+
+msgctxt "#30801"
+msgid "Please configure the API address and sign in first"
+msgstr ""
+
+msgctxt "#30802"
+msgid "Session expired, please sign in again"
+msgstr ""
+
+msgctxt "#30803"
+msgid "Subscription inactive, insufficient permission, or quota exhausted"
+msgstr ""
+
+msgctxt "#30804"
+msgid "Resource not found or line unavailable, refreshing lines"
+msgstr ""
+
+msgctxt "#30805"
+msgid "Device limit reached; remove a device on the web dashboard and retry"
+msgstr ""
+
+msgctxt "#30806"
+msgid "Too many requests, please try again later"
+msgstr ""
+
+msgctxt "#30807"
+msgid "Danmu rate-limited; skipped danmu for this playback"
+msgstr ""
+
+msgctxt "#30808"
+msgid "Server temporarily unavailable (HTTP %d), please try again later"
+msgstr ""
+
+msgctxt "#30809"
+msgid "Network timeout or connection failed: %s"
+msgstr ""
+
+msgctxt "#30810"
+msgid "SSL certificate verification failed; check system clock or network"
+msgstr ""
+
+msgctxt "#30811"
+msgid "Login code invalid or expired (8 digits, keep leading zeros)"
+msgstr ""
+
+msgctxt "#30812"
+msgid "No matching danmu found; use the context menu to select manually"
+msgstr ""
+
+msgctxt "#30813"
+msgid "Speed test finished, but reporting to server failed"
+msgstr ""
+
+msgctxt "#30814"
+msgid "Operation failed: %s"
+msgstr ""
+
+msgctxt "#30901"
+msgid "Play"
+msgstr ""
+
+msgctxt "#30902"
+msgid "Resume"
+msgstr ""
+
+msgctxt "#30903"
+msgid "Switch Version"
+msgstr ""
+
+msgctxt "#30904"
+msgid "Similar"
+msgstr ""
+
+msgctxt "#30905"
+msgid "Cast & Crew"
+msgstr ""
+
+msgctxt "#30906"
+msgid "Seasons"
+msgstr ""
+
+msgctxt "#30907"
+msgid "Episodes"
+msgstr ""
+
+msgctxt "#30908"
+msgid "Favourite"
+msgstr ""
+
+msgctxt "#30909"
+msgid "Favourited ★"
+msgstr ""
+
+msgctxt "#30910"
+msgid "Mark Watched"
+msgstr ""
+
+msgctxt "#30911"
+msgid "Watched ✓"
+msgstr ""
+
+msgctxt "#30912"
+msgid "No overview available."
+msgstr ""
+
+msgctxt "#30913"
+msgid "No playable versions available"
+msgstr ""
+
+msgctxt "#30914"
+msgid "Loading..."
+msgstr ""
+
+msgctxt "#30915"
+msgid "Select Video Version"
+msgstr ""

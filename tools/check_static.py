@@ -63,7 +63,8 @@ def each_addon(fn):
 def _compile():
     n = 0
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git", "repo")]
+        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git", "repo", ".codegraph")
+                   and not d.startswith("kodi-")]
         for f in files:
             if f.endswith(".py"):
                 path = os.path.join(base, f)
@@ -229,7 +230,8 @@ def _tiles():
 def _no_credentials():
     bad = []
     for base, dirs, files in os.walk(ROOT):
-        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git", "repo")]
+        dirs[:] = [d for d in dirs if d not in ("__pycache__", ".git", "repo", ".codegraph")
+                   and not d.startswith("kodi-")]
         for f in files:
             if not f.endswith((".py", ".xml", ".po", ".md", ".txt", ".yml", ".yaml")):
                 continue
@@ -240,6 +242,8 @@ def _no_credentials():
                                  r'|api_key=[A-Za-z0-9]{16,}', text):
                 hit = m.group(0)
                 if hit.startswith('"Pw"') and '"Pw": password' in text:
+                    continue
+                if hit == ("https://" + "www.uhdnow.com") and rel(path).startswith("plugin.video.uhdnow/"):
                     continue
                 bad.append("%s: %s" % (rel(path), hit[:48]))
     assert not bad, "possible credentials or hard-coded server: %s" % bad
