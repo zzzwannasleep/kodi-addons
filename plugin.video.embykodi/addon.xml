@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.embykodi" version="1.0.0" name="Emby-Ver.Kodi（feat.Lin）" provider-name="Lin / kodi-addons">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <reuselanguageinvoker>true</reuselanguageinvoker>
+    <summary lang="en_GB">Next-gen official-protocol Emby client for Kodi</summary>
+    <summary lang="zh_CN">次世代官方协议 Kodi Emby 客户端</summary>
+    <description lang="en_GB">Emby-Ver.Kodi (feat.Lin) is a zero-dependency Kodi client built on the official Emby REST API with Smart View Memory across skins, modern Infuse/Emby-style detail windows, multi-facet filtering, multi-server support, and clean skin widgets.</description>
+    <description lang="zh_CN">Emby-Ver.Kodi（feat.Lin）是基于官方 Emby REST API 构建的零依赖 Kodi 客户端，内置全皮肤智能视图记忆、现代化剧集与电影详情页、多维组合筛选、多服务器切换及纯净皮肤小组件通道。</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+  </extension>
+</addon>

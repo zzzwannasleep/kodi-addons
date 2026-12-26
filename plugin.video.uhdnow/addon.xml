@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addon id="plugin.video.uhdnow" version="1.0.0" name="UHDNow" provider-name="uhd-kodi">
+  <requires>
+    <import addon="xbmc.python" version="3.0.1"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.service" library="service.py"/>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Native UHD streaming client for Kodi 21</summary>
+    <summary lang="zh_CN">Kodi 21 原生 UHD 流媒体客户端</summary>
+    <description lang="en_GB">Native Kodi 21 client for the UHD Stream API and Danmu API. Features Normal and Anime halls, trending rankings, Shanghai-timezone airing calendar, cast and crew exploration, cursor pagination, multi-version selection, delivery line speed testing, background playback sync, and native ASS danmu rendering.</description>
+    <description lang="zh_CN">基于 UHD 官方原生流媒体 API 与弹幕 API 打造的 Kodi 21 客户端。支持普通馆与动漫馆双馆切换、热门榜单、上海时区放送日历、演职员探索、游标分页、双行多版本选择、多线路切换与测速、后台播放进度同步及原生 ASS 弹幕渲染。</description>
+    <platform>all</platform>
+    <license>GPL-3.0-or-later</license>
+    <reuselanguageinvoker>true</reuselanguageinvoker>
+    <assets>
+      <icon>icon.png</icon>
+      <fanart>fanart.jpg</fanart>
+    </assets>
+    <news>1.0.0
+- 首个原生 UHD Stream API 版本：双认证（账号密码 + 8 位登录码）、接入/交付双域名与测速
+- 完整目录导航：普通馆/动漫馆、热门榜单、放送日历、类型、演职员、搜索历史、收藏与继续观看
+- 双行多版本选择器、外挂字幕挂载、原生弹幕 ASS 转换与同屏字幕合并
+- 事件驱动后台服务：进度/停止/完播毫秒级上报与离线重试队列</news>
+  </extension>
+</addon>
