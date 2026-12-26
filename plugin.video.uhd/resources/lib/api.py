@@ -35,7 +35,7 @@ import uuid
 
 TICKS_PER_SEC = 10000000
 CLIENT = "Kodi"
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 # Retried rather than surfaced: the gateway produces these on its own.
 TRANSIENT = (502, 503, 504)
 RETRIES = 3
